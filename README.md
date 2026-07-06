@@ -164,8 +164,15 @@ re-running the scraper regenerates them.)
 
 ## 2. Marketing dashboard (`dashboard/`)
 
-Turns the research into a go-to-market view: channel CAC heatmap, per-character channel rankings,
-and budget allocations for reaching each figure's audience.
+Turns the research into a go-to-market view: a two-funnel B2C acquisition model with per-character
+channel strategy (awareness × acquisition split), a CAC heatmap, and budget allocations for
+reaching each figure's audience.
+
+![HistOracle Marketing Dashboard](dashboard/dashboard_view.png)
+
+> Static preview of `dashboard/output/HistOracle_Marketing_Dashboard.html` (GitHub renders HTML as
+> raw source, so this PNG stands in for it). Open the HTML locally for the interactive version —
+> click any character to see their top channels by funnel role.
 
 **View the pre-built dashboard:** open `dashboard/output/HistOracle_Marketing_Dashboard.html` in
 any browser. No setup needed.
