@@ -1,0 +1,4 @@
+rank,figure,avg_score,group,positive_pct,negative_pct,neutral_pct,distilbert_positive_pct,total_texts
+1,Einstein,-0.0138,Mixed/Neutral,20.1,20.6,59.3,34.7,708
+2,Cleopatra,-0.0308,Mixed/Neutral,12.1,16.0,71.9,33.3,726
+3,Gandhi,-0.1478,Moderately Negative,11.8,29.6,58.5,31.9,743

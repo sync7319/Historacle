@@ -1,0 +1,12 @@
+channel,cpm_usd,ctr_pct,trial_cvr_pct,trial_to_paid_pct,min_budget_usd,production_cost_usd,age_skew,interest_tags,tone,brand_safety,time_to_signal_weeks
+tiktok_ads,7.50,1.30,2.40,12.0,500,800,13-34,"science,art,history,edutainment,space",playful,medium,1
+instagram_reels,9.20,0.90,2.10,11.0,500,700,18-44,"art,fashion,history,science,aesthetic",playful,high,1
+youtube_preroll,11.50,0.45,1.80,15.0,1000,1200,18-65,"science,history,documentary,space,literature",reverent,high,2
+youtube_sponsorship,18.00,2.50,5.00,18.0,1500,500,18-54,"science,history,space,literature,engineering",reverent,high,3
+pinterest_ads,5.80,0.35,1.40,10.0,500,400,25-54,"art,renaissance,aesthetic,fashion,history",playful,high,2
+twitter_x_ads,8.40,0.50,1.20,9.0,500,300,25-54,"science,literature,debate,space,history",edgy,low,1
+meta_feed_ads,10.50,0.80,2.00,12.0,500,500,25-65,"history,science,art,literature,documentary",reverent,high,1
+podcast_host_read,25.00,3.50,4.20,20.0,3000,400,25-54,"science,history,space,literature,documentary",reverent,high,4
+google_search,0.00,3.20,6.00,22.0,500,200,18-65,"all",neutral,high,1
+seo_content,0.00,0.00,3.50,18.0,200,1500,18-65,"all",reverent,high,12
+edu_trade_press,15.00,1.00,2.50,25.0,2000,800,25-65,"education,science,literature,history,classroom",reverent,high,8

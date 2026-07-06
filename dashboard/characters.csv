@@ -1,0 +1,8 @@
+character,target_age,interest_tags,tone,gender_skew,edu_fit,controversy_risk,engagement_score,sentiment_pos_pct,notes
+Marie Curie,16-44,"science,women_in_STEM,history,edutainment",reverent,female-skew,high,low,0.539,34.0,Highest engagement in lineup; STEM role-model angle
+Einstein,16-65,"science,space,history,documentary,debate",reverent,balanced,high,low,0.515,34.7,Broadest appeal; consistent across communities
+Leonardo da Vinci,18-54,"art,renaissance,science,engineering,history",reverent,balanced,high,low,0.440,32.0,Polymath angle bridges art & STEM audiences
+Shakespeare,16-54,"literature,history,debate,classroom,art",reverent,balanced,high,low,0.433,33.0,Classroom adoption is strongest channel
+Neil Armstrong,18-65,"space,engineering,history,documentary",reverent,male-skew,medium,low,0.430,33.5,Space nostalgia; older skew vs rest of lineup
+Nikola Tesla,18-44,"science,engineering,edgy,debate,history",edgy,male-skew,medium,low,0.426,33.0,Cult internet following; meme-friendly
+Michelangelo,18-54,"art,renaissance,aesthetic,history,classroom",reverent,balanced,medium,low,0.411,32.5,Aesthetic-led visual marketing wins here

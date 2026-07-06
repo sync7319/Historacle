@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Marie Curie — HistOracle</title>
+  <link rel="stylesheet" href="/static/site.css?v=3" />
+  <link rel="stylesheet" href="/static/chatbot.css?v=3" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+</head>
+<body data-character="curie">
+
+<nav class="site-nav">
+  <a href="/" class="brand">Hist<em>Oracle</em></a>
+  <span class="nav-sep">|</span>
+  <a href="/" class="nav-link">Dashboard</a>
+  <a href="/characters/einstein" class="nav-link">Einstein</a>
+  <a href="/characters/shakespeare" class="nav-link">Shakespeare</a>
+  <a href="/characters/davinci" class="nav-link">Da Vinci</a>
+  <a href="/characters/armstrong" class="nav-link">Armstrong</a>
+  <a href="/characters/michelangelo" class="nav-link">Michelangelo</a>
+  <a href="/characters/curie" class="nav-link active">Curie</a>
+  <a href="/characters/tesla" class="nav-link">Tesla</a>
+  <span class="nav-spacer"></span>
+  <span class="nav-tag">7 figures · 8,726 posts · 87.4% ROC AUC</span>
+</nav>
+
+<div class="char-dash">
+
+  <div class="char-dash-hero">
+    <div class="cdh-info">
+      <div class="cdh-eyebrow">Science · Education · Women in STEM</div>
+      <div class="cdh-name">Marie Curie</div>
+      <div class="cdh-tag">Highest predicted engagement in the lineup (0.539) and highest net sentiment (+22.3pp). Posts average 32.6 comments each — the highest comment rate in the entire dataset. Replaced Cleopatra at a cost of 0.01 engagement points, removing the dataset's biggest controversy risk.</div>
+    </div>
+    <div class="cdh-kpis">
+      <div class="stat">
+        <div class="stat-label">Audience pull</div>
+        <div class="stat-value qual">Highest in lineup</div>
+        <div class="stat-sub">Score <span class="num">0.54 / 1.0</span> · the most-discussed figure on Reddit (see homepage context)</div>
+      </div>
+      <div class="stat">
+        <div class="stat-label">Public reception</div>
+        <div class="stat-value qual">Most positive in lineup</div>
+        <div class="stat-sub">Skews positive by <span class="num">22 points</span> — 38% positive vs. 15% negative</div>
+      </div>
+      <div class="stat">
+        <div class="stat-label">Conversation depth</div>
+        <div class="stat-value qual">Most-discussed figure</div>
+        <div class="stat-sub">Avg. <span class="num">32.6</span> comments per post — the highest comment rate in the entire dataset</div>
+      </div>
+      <div class="stat">
+        <div class="stat-label">Day-1 launch readiness</div>
+        <div class="stat-value qual">Launch-ready</div>
+        <div class="stat-sub">Qualitative review: <span class="num">8 / 10</span> · clean replacement for Cleopatra</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="char-dash-mid">
+    <div class="chart-card">
+      <div class="ct-title">Sentiment breakdown · 489 texts</div>
+      <div class="ct-sub">LLM (Gemini) classification — % of analyzed posts and comments</div>
+      <div class="ct-wrap"><canvas id="cSent"></canvas></div>
+    </div>
+    <div class="chart-card">
+      <div class="ct-title">Sensory profile · relative intensity</div>
+      <div class="ct-sub">Five-sense weight based on documented biographical detail and chat potential</div>
+      <div class="ct-wrap"><canvas id="cRadar"></canvas></div>
+    </div>
+  </div>
+
+  <div class="char-dash-senses">
+    <div class="sense-tile">
+      <div class="st-icon">👁</div>
+      <span class="st-label">Sight</span>
+      <ul class="st-items">
+        <li><strong>Faint blue-green glow</strong> from radium chloride on her lab desk at night</li>
+        <li>Handwriting in French and Polish on the same page</li>
+        <li>Sorbonne lecture hall — first woman to teach there, at Pierre's lectern</li>
+        <li>The Polish countryside at Szczuki, her family's estate</li>
+      </ul>
+    </div>
+    <div class="sense-tile">
+      <div class="st-icon">👂</div>
+      <span class="st-label">Sound</span>
+      <ul class="st-items">
+        <li>"Could it be true?" — Pierre's voice the first time they saw the glow</li>
+        <li>Pen scratch on lab notebooks (still radioactive a century later)</li>
+        <li>Paris cafés, factory whistles, horse carriages</li>
+        <li>WWI artillery between rounds, driving the Petites Curies</li>
+      </ul>
+    </div>
+    <div class="sense-tile">
+      <div class="st-icon">👃</div>
+      <span class="st-label">Smell</span>
+      <ul class="st-items">
+        <li>Pitchblende boiling in iron cauldrons in a leaky shed</li>
+        <li>Coal smoke from Paris winters</li>
+        <li>Damp wool from her threadbare student coat</li>
+        <li>Iodide and sulfate solutions in the lab</li>
+      </ul>
+    </div>
+    <div class="sense-tile">
+      <div class="st-icon">✋</div>
+      <span class="st-label">Touch</span>
+      <ul class="st-items">
+        <li>Pitchblende ore — heavy, dense, dark</li>
+        <li>Wooden iron-rod handles, stirring 40 lbs of ore for hours</li>
+        <li>Linen lab apron stained with chemicals</li>
+        <li>The cold weight of two Nobel medals — kept simply, never displayed</li>
+      </ul>
+    </div>
+    <div class="sense-tile">
+      <div class="st-icon">👅</div>
+      <span class="st-label">Taste</span>
+      <ul class="st-items">
+        <li>Pierogi, rosół, bigos, sernik — Polish childhood food</li>
+        <li>Café au lait, baguette, basic bistro fare in Paris</li>
+        <li>Endless tea during long lab nights</li>
+        <li>Bread and butter as a starving student — fainting from hunger more than once</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="char-dash-angles">
+    <div class="angle-card">
+      <div class="ac-title">The unsung-hero swap</div>
+      <div class="ac-body">Curie replaces Cleopatra — cut a queen for a scientist, swapped controversy for a quiet hero, and the data backed it up. This is the keynote-slide moment for HistOracle's launch: proof the product has taste, not just hype.</div>
+    </div>
+    <div class="angle-card">
+      <div class="ac-title">Women in STEM — strongest edtech pitch</div>
+      <div class="ac-body">Foundational figure for an audience edtech under-serves. Partnerships: Society of Women Engineers, Girls Who Code, AAUW, university physics and chemistry departments. 32.6 avg comments proves students keep talking.</div>
+    </div>
+    <div class="angle-card">
+      <div class="ac-title">Cold + glow sensory contrast</div>
+      <div class="ac-body">Curie's life is cold — Paris winters, an unheated shed, poverty before fame. Then radium glows. Marketing visual: dark with a single point of blue-green light. Restrained, scientific, elegant. This is the launch-event lighting.</div>
+    </div>
+    <div class="angle-card">
+      <div class="ac-title">Polish-French food event</div>
+      <div class="ac-body">Pierogi station + croissants + radium-blue cocktails (curaçao + tonic water glows under UV light — visual punchline that needs no explaining). Easy, authentic, photographs perfectly.</div>
+    </div>
+  </div>
+
+</div>
+<footer class="site-foot">
+  HistOracle · Marie Curie · Engagement 0.539 · +22.3pp net sentiment · April 2026
+</footer>
+
+<script>
+  Chart.defaults.color='#7A6E58'; Chart.defaults.borderColor='#231F17';
+  Chart.defaults.font.family="'Georgia', serif"; Chart.defaults.font.size=10;
+  const GOLD='#C9A84C',POS='#6DBF7E',NEG='#C85C5C',MUTED='#7A6E58',CREAM='#EDE0C4';
+
+  new Chart(document.getElementById('cSent'),{
+    type:'bar',
+    data:{labels:['Positive','Neutral','Negative'],datasets:[{data:[37.6,47.0,15.3],backgroundColor:[POS+'88','#3A322888',NEG+'88'],borderColor:[POS,'#5A5040',NEG],borderWidth:1,borderRadius:4}]},
+    options:{indexAxis:'y',responsive:true,maintainAspectRatio:false,
+      plugins:{legend:{display:false},tooltip:{callbacks:{label:c=>'  '+c.parsed.x+'%'}}},
+      scales:{x:{min:0,max:70,grid:{color:'#1E1A12'},ticks:{color:MUTED,callback:v=>v+'%'}},y:{grid:{display:false},ticks:{color:CREAM,font:{size:11}}}}}
+  });
+
+  new Chart(document.getElementById('cRadar'),{
+    type:'radar',
+    data:{labels:['Sight','Sound','Smell','Touch','Taste'],datasets:[{data:[8,6,9,7,6],backgroundColor:GOLD+'22',borderColor:GOLD,borderWidth:1.5,pointBackgroundColor:GOLD,pointRadius:3}]},
+    options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false}},
+      scales:{r:{min:0,max:10,grid:{color:'#231F17'},angleLines:{color:'#231F17'},pointLabels:{color:CREAM,font:{size:11}},ticks:{display:false}}}}
+  });
+</script>
+
+<script src="/static/chatbot.js?v=3"></script>
+</body>
+</html>

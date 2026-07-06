@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Michelangelo — HistOracle</title>
+  <link rel="stylesheet" href="/static/site.css?v=3" />
+  <link rel="stylesheet" href="/static/chatbot.css?v=3" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+</head>
+<body data-character="michelangelo">
+
+<nav class="site-nav">
+  <a href="/" class="brand">Hist<em>Oracle</em></a>
+  <span class="nav-sep">|</span>
+  <a href="/" class="nav-link">Dashboard</a>
+  <a href="/characters/einstein" class="nav-link">Einstein</a>
+  <a href="/characters/shakespeare" class="nav-link">Shakespeare</a>
+  <a href="/characters/davinci" class="nav-link">Da Vinci</a>
+  <a href="/characters/armstrong" class="nav-link">Armstrong</a>
+  <a href="/characters/michelangelo" class="nav-link active">Michelangelo</a>
+  <a href="/characters/curie" class="nav-link">Curie</a>
+  <a href="/characters/tesla" class="nav-link">Tesla</a>
+  <span class="nav-spacer"></span>
+  <span class="nav-tag">7 figures · 8,726 posts · 87.4% ROC AUC</span>
+</nav>
+
+<div class="char-dash">
+
+  <div class="char-dash-hero">
+    <div class="cdh-info">
+      <div class="cdh-eyebrow">Sculpture · Painting · Renaissance Italy</div>
+      <div class="cdh-name">Michelangelo</div>
+      <div class="cdh-tag">Largest text volume in the lineup (686 posts and comments). Dramatic, irascible, brilliant — the counterweight to da Vinci's serene polymath. "He never tasted a tomato" is the launch tagline: counterintuitive, immediately memorable, and it does the marketing by itself.</div>
+    </div>
+    <div class="cdh-kpis">
+      <div class="stat">
+        <div class="stat-label">Audience pull</div>
+        <div class="stat-value qual">Steady, sample-rich</div>
+        <div class="stat-sub">Score <span class="num">0.41 / 1.0</span> · the largest sample behind any conclusion in the lineup</div>
+      </div>
+      <div class="stat">
+        <div class="stat-label">Public reception</div>
+        <div class="stat-value qual">Strongly positive</div>
+        <div class="stat-sub">Skews positive by <span class="num">19 points</span> — 33% positive vs. 14% negative</div>
+      </div>
+      <div class="stat">
+        <div class="stat-label">Confidence level</div>
+        <div class="stat-value qual">Highest in lineup</div>
+        <div class="stat-sub"><span class="num">686</span> posts analyzed — most data of any figure, smallest margin for error</div>
+      </div>
+      <div class="stat">
+        <div class="stat-label">Day-1 launch readiness</div>
+        <div class="stat-value qual">Launch-ready</div>
+        <div class="stat-sub">Qualitative review: <span class="num">7 / 10</span> · "never tasted a tomato" is the marketing hook</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="char-dash-mid">
+    <div class="chart-card">
+      <div class="ct-title">Sentiment breakdown · 686 texts</div>
+      <div class="ct-sub">LLM (Gemini) classification — % of analyzed posts and comments</div>
+      <div class="ct-wrap"><canvas id="cSent"></canvas></div>
+    </div>
+    <div class="chart-card">
+      <div class="ct-title">Sensory profile · relative intensity</div>
+      <div class="ct-sub">Five-sense weight based on documented biographical detail and chat potential</div>
+      <div class="ct-wrap"><canvas id="cRadar"></canvas></div>
+    </div>
+  </div>
+
+  <div class="char-dash-senses">
+    <div class="sense-tile">
+      <div class="st-icon">👁</div>
+      <span class="st-label">Sight</span>
+      <ul class="st-items">
+        <li>Carrara marble — white-veined; he identified a quarry by the grain</li>
+        <li>His own sonnets, often to Tommaso Cavalieri</li>
+        <li>The Sistine ceiling at completion, 1512 — scaffolding still up, fresco wet</li>
+        <li>David, unveiled in Florence in 1504 — he was 26</li>
+      </ul>
+    </div>
+    <div class="sense-tile">
+      <div class="st-icon">👂</div>
+      <span class="st-label">Sound</span>
+      <ul class="st-items">
+        <li>Steel hammer on hardened chisel ringing on marble</li>
+        <li>His own coughing — paint dripped on his face four Sistine years</li>
+        <li>Arguing — he yelled at Pope Julius II in public, repeatedly</li>
+        <li>Florence church bells passing Brunelleschi's dome daily</li>
+      </ul>
+    </div>
+    <div class="sense-tile">
+      <div class="st-icon">👃</div>
+      <span class="st-label">Smell</span>
+      <ul class="st-items">
+        <li>Carrara marble dust — white, fine, gets into everything</li>
+        <li>Linseed oil and turpentine in his Rome studio</li>
+        <li>Tallow candles burning all night when he worked</li>
+        <li>His own beard, by his letters — famously unwashed and slovenly</li>
+      </ul>
+    </div>
+    <div class="sense-tile">
+      <div class="st-icon">✋</div>
+      <span class="st-label">Touch</span>
+      <ul class="st-items">
+        <li>Marble — cool, hard, slightly absorbent ("I am no painter")</li>
+        <li>Wet plaster — fresco demands fast work before it sets</li>
+        <li>Hammer worn smooth in his hand over decades</li>
+        <li>Sore neck and shoulders for years after the Sistine</li>
+      </ul>
+    </div>
+    <div class="sense-tile">
+      <div class="st-icon">👅</div>
+      <span class="st-label">Taste</span>
+      <ul class="st-items">
+        <li><strong>Never tasted a tomato.</strong> Not in Italy until after his death.</li>
+        <li>Tuscan farm food — bread, wine, onions, salt cod, hard cheese</li>
+        <li>"I am eating bread without wine and onions" — letter complaining about Sistine poverty</li>
+        <li>He hated the lavish papal banquets he was forced to attend</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="char-dash-angles">
+    <div class="angle-card">
+      <div class="ac-title">"He never tasted a tomato."</div>
+      <div class="ac-body">The launch tagline. Counterintuitive, memorable, makes Italians on TikTok do double-takes. Fits in one Instagram caption and unlocks a whole conversation. Lead with this everywhere.</div>
+    </div>
+    <div class="angle-card">
+      <div class="ac-title">Arts museum + Florence/Rome travel</div>
+      <div class="ac-body">Galleria dell'Accademia (David), Vatican Museums, Bargello, Casa Buonarroti. Two of Europe's most-visited cities revolve around his work. Italian tourism boards and Condé Nast Traveler.</div>
+    </div>
+    <div class="angle-card">
+      <div class="ac-title">The Pope-fight angle</div>
+      <div class="ac-body">Punched a fellow sculptor at 16 — broke his own nose. Fought Pope Julius II constantly. He was not a nice man. The persona is dramatic, snippy, brilliant, and self-aware. Much more interesting than a noble-artist caricature.</div>
+    </div>
+    <div class="angle-card">
+      <div class="ac-title">Cavalieri + Ninja Turtles</div>
+      <div class="ac-body">His poems to Tommaso Cavalieri are some of the earliest male homoerotic love poetry in Western literature — real LGBTQ+ history-month angle. The most-engaged Reddit post about him? Ninja Turtles. Lean in, not away.</div>
+    </div>
+  </div>
+
+</div>
+<footer class="site-foot">
+  HistOracle · Michelangelo · Engagement 0.411 · 686 texts · April 2026
+</footer>
+
+<script>
+  Chart.defaults.color='#7A6E58'; Chart.defaults.borderColor='#231F17';
+  Chart.defaults.font.family="'Georgia', serif"; Chart.defaults.font.size=10;
+  const GOLD='#C9A84C',POS='#6DBF7E',NEG='#C85C5C',MUTED='#7A6E58',CREAM='#EDE0C4';
+
+  new Chart(document.getElementById('cSent'),{
+    type:'bar',
+    data:{labels:['Positive','Neutral','Negative'],datasets:[{data:[33.4,52.6,14.0],backgroundColor:[POS+'88','#3A322888',NEG+'88'],borderColor:[POS,'#5A5040',NEG],borderWidth:1,borderRadius:4}]},
+    options:{indexAxis:'y',responsive:true,maintainAspectRatio:false,
+      plugins:{legend:{display:false},tooltip:{callbacks:{label:c=>'  '+c.parsed.x+'%'}}},
+      scales:{x:{min:0,max:70,grid:{color:'#1E1A12'},ticks:{color:MUTED,callback:v=>v+'%'}},y:{grid:{display:false},ticks:{color:CREAM,font:{size:11}}}}}
+  });
+
+  new Chart(document.getElementById('cRadar'),{
+    type:'radar',
+    data:{labels:['Sight','Sound','Smell','Touch','Taste'],datasets:[{data:[8,7,8,9,5],backgroundColor:GOLD+'22',borderColor:GOLD,borderWidth:1.5,pointBackgroundColor:GOLD,pointRadius:3}]},
+    options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false}},
+      scales:{r:{min:0,max:10,grid:{color:'#231F17'},angleLines:{color:'#231F17'},pointLabels:{color:CREAM,font:{size:11}},ticks:{display:false}}}}
+  });
+</script>
+
+<script src="/static/chatbot.js?v=3"></script>
+</body>
+</html>

@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Neil Armstrong — HistOracle</title>
+  <link rel="stylesheet" href="/static/site.css?v=3" />
+  <link rel="stylesheet" href="/static/chatbot.css?v=3" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+</head>
+<body data-character="armstrong">
+
+<nav class="site-nav">
+  <a href="/" class="brand">Hist<em>Oracle</em></a>
+  <span class="nav-sep">|</span>
+  <a href="/" class="nav-link">Dashboard</a>
+  <a href="/characters/einstein" class="nav-link">Einstein</a>
+  <a href="/characters/shakespeare" class="nav-link">Shakespeare</a>
+  <a href="/characters/davinci" class="nav-link">Da Vinci</a>
+  <a href="/characters/armstrong" class="nav-link active">Armstrong</a>
+  <a href="/characters/michelangelo" class="nav-link">Michelangelo</a>
+  <a href="/characters/curie" class="nav-link">Curie</a>
+  <a href="/characters/tesla" class="nav-link">Tesla</a>
+  <span class="nav-spacer"></span>
+  <span class="nav-tag">7 figures · 8,726 posts · 87.4% ROC AUC</span>
+</nav>
+
+<div class="char-dash">
+
+  <div class="char-dash-hero">
+    <div class="cdh-info">
+      <div class="cdh-eyebrow">Exploration · Space · Living Memory</div>
+      <div class="cdh-name">Neil Armstrong</div>
+      <div class="cdh-tag">The lineup's only living-memory figure — died 2012, most users have a parent who watched the landing live. Moon dust smelled like spent gunpowder. That single detail is the best viral hook in the entire dataset. Quiet, matter-of-fact humility plays well in 2026.</div>
+    </div>
+    <div class="cdh-kpis">
+      <div class="stat">
+        <div class="stat-label">Audience pull</div>
+        <div class="stat-value qual">Living-memory anchor</div>
+        <div class="stat-sub">Score <span class="num">0.43 / 1.0</span> · solidly above the launch baseline</div>
+      </div>
+      <div class="stat">
+        <div class="stat-label">Public reception</div>
+        <div class="stat-value qual">Strongly positive</div>
+        <div class="stat-sub">Posts skew positive by <span class="num">20 points</span> — 35% positive vs. 14% negative</div>
+      </div>
+      <div class="stat">
+        <div class="stat-label">Tone of discussion</div>
+        <div class="stat-value qual">Reverent, not hyped</div>
+        <div class="stat-sub">Heroic language is used to <em>document</em>, not to cheer — largest such gap in the dataset</div>
+      </div>
+      <div class="stat">
+        <div class="stat-label">Day-1 launch readiness</div>
+        <div class="stat-value qual">Launch-ready</div>
+        <div class="stat-sub">Qualitative review: <span class="num">8 / 10</span> · clean, high-trust persona</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="char-dash-mid">
+    <div class="chart-card">
+      <div class="ct-title">Sentiment breakdown · 475 texts</div>
+      <div class="ct-sub">LLM (Gemini) classification — % of analyzed posts and comments</div>
+      <div class="ct-wrap"><canvas id="cSent"></canvas></div>
+    </div>
+    <div class="chart-card">
+      <div class="ct-title">Sensory profile · relative intensity</div>
+      <div class="ct-sub">Five-sense weight based on documented biographical detail and chat potential</div>
+      <div class="ct-wrap"><canvas id="cRadar"></canvas></div>
+    </div>
+  </div>
+
+  <div class="char-dash-senses">
+    <div class="sense-tile">
+      <div class="st-icon">👁</div>
+      <span class="st-label">Sight</span>
+      <ul class="st-items">
+        <li>Lunar surface — gray, brown-tinged at sunrise, pure black sky</li>
+        <li>Earth as a marble from 240,000 miles</li>
+        <li>The famous visor photo — it's Aldrin, not Armstrong</li>
+        <li>The flag they planted (fell over on liftoff)</li>
+      </ul>
+    </div>
+    <div class="sense-tile">
+      <div class="st-icon">👂</div>
+      <span class="st-label">Sound</span>
+      <ul class="st-items">
+        <li>"Houston, Tranquility Base here. The Eagle has landed."</li>
+        <li>Saturn V — 7.6 million lbs of thrust, loudest human-made sound</li>
+        <li>Vacuum hiss of cabin depressurization before EVA</li>
+        <li>Korea-era F9F Panther (78 combat missions; ejected once)</li>
+      </ul>
+    </div>
+    <div class="sense-tile">
+      <div class="st-icon">👃</div>
+      <span class="st-label">Smell</span>
+      <ul class="st-items">
+        <li><strong>Moon dust smelled like spent gunpowder.</strong> Tracked in on boots.</li>
+        <li>Apollo capsule — sweat, metallic electronics, spacesuit chemicals</li>
+        <li>Freeze-dried food rehydrated with a water gun</li>
+        <li>Cape Canaveral salt air on launch day, July 16, 1969</li>
+      </ul>
+    </div>
+    <div class="sense-tile">
+      <div class="st-icon">✋</div>
+      <span class="st-label">Touch</span>
+      <ul class="st-items">
+        <li>A21 spacesuit — 21 layers, 280 lbs (38 lbs in lunar gravity)</li>
+        <li>Lunar regolith underfoot — felt it give and crunch through the boots</li>
+        <li>The Eagle ladder — practiced thousands of times on Earth</li>
+        <li>Jet stick from his Korean War F9F Panther</li>
+      </ul>
+    </div>
+    <div class="sense-tile">
+      <div class="st-icon">👅</div>
+      <span class="st-label">Taste</span>
+      <ul class="st-items">
+        <li>Apollo food — beef and veg, chicken and rice, Tang</li>
+        <li>Butterscotch pudding from a tube in lunar orbit</li>
+        <li>Wapakoneta diner pancakes — his Ohio hometown</li>
+        <li>White Burgundy in his post-NASA Cincinnati professor years</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="char-dash-angles">
+    <div class="angle-card">
+      <div class="ac-title">Moon dust = the viral hook</div>
+      <div class="ac-body">"Did you know the moon smells like gunpowder?" — short, true, surprising, leads naturally into a longer chat. The single best demo line in the lineup. Leads every social post on day one.</div>
+    </div>
+    <div class="angle-card">
+      <div class="ac-title">STEM + space crossover</div>
+      <div class="ac-body">SpaceX, Blue Origin, NASA Artemis audiences. Planetariums. Air & Space Museum. Houston Space Center. Universities with aerospace engineering programs. Concrete partnerships, aligned audience.</div>
+    </div>
+    <div class="angle-card">
+      <div class="ac-title">Quiet hero positioning</div>
+      <div class="ac-body">Armstrong refused to monetize his fame. Turned down most endorsements. Went home to Ohio and taught engineering. Quietly competent humility is on-trend in 2026 in a way it wasn't ten years ago.</div>
+    </div>
+    <div class="angle-card">
+      <div class="ac-title">Conspiracy engagement (productive)</div>
+      <div class="ac-body">The chatbot dismantles moon-landing conspiracy theories patiently, with humor, citing details only someone who was there could know. Excellent demo content — the conversation gets dramatic fast.</div>
+    </div>
+  </div>
+
+</div>
+<footer class="site-foot">
+  HistOracle · Neil Armstrong · Engagement 0.430 · +20.4pp net sentiment · April 2026
+</footer>
+
+<script>
+  Chart.defaults.color='#7A6E58'; Chart.defaults.borderColor='#231F17';
+  Chart.defaults.font.family="'Georgia', serif"; Chart.defaults.font.size=10;
+  const GOLD='#C9A84C',POS='#6DBF7E',NEG='#C85C5C',MUTED='#7A6E58',CREAM='#EDE0C4';
+
+  new Chart(document.getElementById('cSent'),{
+    type:'bar',
+    data:{labels:['Positive','Neutral','Negative'],datasets:[{data:[34.5,51.4,14.1],backgroundColor:[POS+'88','#3A322888',NEG+'88'],borderColor:[POS,'#5A5040',NEG],borderWidth:1,borderRadius:4}]},
+    options:{indexAxis:'y',responsive:true,maintainAspectRatio:false,
+      plugins:{legend:{display:false},tooltip:{callbacks:{label:c=>'  '+c.parsed.x+'%'}}},
+      scales:{x:{min:0,max:70,grid:{color:'#1E1A12'},ticks:{color:MUTED,callback:v=>v+'%'}},y:{grid:{display:false},ticks:{color:CREAM,font:{size:11}}}}}
+  });
+
+  new Chart(document.getElementById('cRadar'),{
+    type:'radar',
+    data:{labels:['Sight','Sound','Smell','Touch','Taste'],datasets:[{data:[9,8,10,8,5],backgroundColor:GOLD+'22',borderColor:GOLD,borderWidth:1.5,pointBackgroundColor:GOLD,pointRadius:3}]},
+    options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false}},
+      scales:{r:{min:0,max:10,grid:{color:'#231F17'},angleLines:{color:'#231F17'},pointLabels:{color:CREAM,font:{size:11}},ticks:{display:false}}}}
+  });
+</script>
+
+<script src="/static/chatbot.js?v=3"></script>
+</body>
+</html>

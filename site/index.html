@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HistOracle — Character Intelligence Dashboard</title>
+  <link rel="stylesheet" href="/static/site.css?v=3" />
+  <link rel="stylesheet" href="/static/chatbot.css?v=3" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+</head>
+<body data-character="">
+
+<nav class="site-nav">
+  <a href="/" class="brand">Hist<em>Oracle</em></a>
+  <span class="nav-sep">|</span>
+  <a href="/" class="nav-link active">Dashboard</a>
+  <a href="/characters/einstein" class="nav-link">Einstein</a>
+  <a href="/characters/shakespeare" class="nav-link">Shakespeare</a>
+  <a href="/characters/davinci" class="nav-link">Da Vinci</a>
+  <a href="/characters/armstrong" class="nav-link">Armstrong</a>
+  <a href="/characters/michelangelo" class="nav-link">Michelangelo</a>
+  <a href="/characters/curie" class="nav-link">Curie</a>
+  <a href="/characters/tesla" class="nav-link">Tesla</a>
+  <span class="nav-spacer"></span>
+  <span class="nav-tag">7 figures · 8,726 Reddit posts · 87% model accuracy</span>
+</nav>
+
+<div class="dash-page">
+
+  <div class="dash-header">
+    <div class="dash-eyebrow">Character Selection Intelligence · April 2026</div>
+    <div class="dash-title">The seven figures HistOracle launches with — and why.</div>
+    <div class="dash-lede">
+      Four research layers stand between a candidate figure and the launch lineup:
+      <strong>sentiment analysis</strong> on 25,000 Reddit posts,
+      a <strong>qualitative review</strong> by NVIDIA Nemotron, a
+      <strong>predictive engagement model</strong> trained on 8,726 posts across 53 historical figures
+      (87% accuracy), and a <strong>marketing channel model</strong> mapping how each figure
+      reaches and converts an audience. Every figure must clear all four. Below is the full picture.
+    </div>
+  </div>
+
+  <!-- KPI STRIP — translated from raw metrics into plain-English headlines -->
+  <div class="kpi-strip">
+    <div class="stat">
+      <div class="stat-label">Launch Lineup</div>
+      <div class="stat-value">7</div>
+      <div class="stat-sub">Science · art · exploration · literature</div>
+    </div>
+    <div class="stat">
+      <div class="stat-label">Model Accuracy</div>
+      <div class="stat-value">87%</div>
+      <div class="stat-sub">Predicts above-average engagement on Reddit</div>
+    </div>
+    <div class="stat">
+      <div class="stat-label">Top Audience Pull</div>
+      <div class="stat-value qual">Marie Curie</div>
+      <div class="stat-sub">Avg. <span class="num">32.6</span> comments per post — most discussed figure</div>
+    </div>
+    <div class="stat">
+      <div class="stat-label">Most Positive Reception</div>
+      <div class="stat-value qual">Marie Curie</div>
+      <div class="stat-sub">Public response leans positive by <span class="tip" data-tip="Net sentiment = % of posts that read positive minus % that read negative. Higher = the audience reaction skews more favorable.">22 points</span></div>
+    </div>
+    <div class="stat">
+      <div class="stat-label">Friendliest Conversation</div>
+      <div class="stat-value qual">Leonardo da Vinci</div>
+      <div class="stat-sub"><span class="tip" data-tip="For every negative post about da Vinci, the dataset contains 2.6 positive ones — the highest ratio in the lineup.">2.6 positive posts</span> per negative one</div>
+    </div>
+  </div>
+
+  <div class="disclaimer">
+    <strong>How to read these numbers.</strong> Sentiment scores from large language models carry a known
+    negative bias — every figure scores lower in absolute terms than the public actually feels.
+    Compare figures <em>relative to each other</em>, not against an absolute scale. Rankings and
+    differences between figures are what matter, not the raw values.
+  </div>
+
+  <!-- CHARACTER GRID -->
+  <h2 class="section-title">
+    The launch lineup
+    <span class="section-eyebrow">7 selected · 2 pending review</span>
+  </h2>
+  <div class="char-grid">
+
+    <a href="/characters/einstein" class="char-card">
+      <div class="cc-tag">Science · Culture</div>
+      <div class="cc-name">Albert Einstein</div>
+      <div class="cc-meta">
+        <span class="mch">Audience pull <span>Strong</span></span>
+        <span class="mch">Reach <span>Cross-audience</span></span>
+      </div>
+      <div class="cc-blurb">Pop culture's universal shorthand for genius. Consistent appeal across every audience we tested — not dependent on any single community. The meme is the front door; the substance keeps users.</div>
+      <div class="cc-link">Open character brief →</div>
+    </a>
+
+    <a href="/characters/shakespeare" class="char-card">
+      <div class="cc-tag">Literature · Edtech</div>
+      <div class="cc-name">William Shakespeare</div>
+      <div class="cc-meta">
+        <span class="mch">Suitability <span>8 / 10</span></span>
+        <span class="mch">Pitch <span>Classroom</span></span>
+      </div>
+      <div class="cc-blurb">Highest qualitative-fit score in the lineup. The authorship debate is productive controversy — good for the product. Every English class in the world is the direct edtech pitch.</div>
+      <div class="cc-link">Open character brief →</div>
+    </a>
+
+    <a href="/characters/davinci" class="char-card">
+      <div class="cc-tag">Art · Science · Design</div>
+      <div class="cc-name">Leonardo da Vinci</div>
+      <div class="cc-meta">
+        <span class="mch">Mood <span>2.6× positive</span></span>
+        <span class="mch">Negative posts <span>13%</span></span>
+      </div>
+      <div class="cc-blurb">Friendliest conversation in the dataset. Lowest negative share of any figure (13%). Serves four professional audiences simultaneously — art, engineering, science, design.</div>
+      <div class="cc-link">Open character brief →</div>
+    </a>
+
+    <a href="/characters/armstrong" class="char-card">
+      <div class="cc-tag">Exploration · Living Memory</div>
+      <div class="cc-name">Neil Armstrong</div>
+      <div class="cc-meta">
+        <span class="mch">Reception <span>+20 net</span></span>
+        <span class="mch">Era <span>Living memory</span></span>
+      </div>
+      <div class="cc-blurb">The lineup's only living-memory figure (died 2012). Moon dust smelled like spent gunpowder — the single best viral hook in the entire dataset. Quiet humility plays well in 2026.</div>
+      <div class="cc-link">Open character brief →</div>
+    </a>
+
+    <a href="/characters/michelangelo" class="char-card">
+      <div class="cc-tag">Sculpture · Renaissance</div>
+      <div class="cc-name">Michelangelo</div>
+      <div class="cc-meta">
+        <span class="mch">Sample size <span>686 posts</span></span>
+        <span class="mch">Hook <span>Travel · Art</span></span>
+      </div>
+      <div class="cc-blurb">Largest text volume in the lineup — the most data behind every conclusion. "He never tasted a tomato" is the launch tagline: counterintuitive, memorable, and it does the marketing itself. Florence + Rome travel hook built in.</div>
+      <div class="cc-link">Open character brief →</div>
+    </a>
+
+    <a href="/characters/curie" class="char-card">
+      <div class="cc-tag">Science · Women in STEM</div>
+      <div class="cc-name">Marie Curie</div>
+      <div class="cc-meta">
+        <span class="mch">Audience pull <span>Highest</span></span>
+        <span class="mch">Reception <span>Most positive</span></span>
+      </div>
+      <div class="cc-blurb">Highest predicted engagement and most positive reception in the lineup. Replaced Cleopatra at a 0.01-point cost in engagement — eliminated the dataset's biggest controversy. The data-backed edtech case.</div>
+      <div class="cc-link">Open character brief →</div>
+    </a>
+
+    <a href="/characters/tesla" class="char-card">
+      <div class="cc-tag">Engineering · Redemption</div>
+      <div class="cc-name">Nikola Tesla</div>
+      <div class="cc-meta">
+        <span class="mch">Positive share <span>36%</span></span>
+        <span class="mch">Audience <span>Cult following</span></span>
+      </div>
+      <div class="cc-blurb">Highest absolute share of positive posts in the lineup. The internet's posthumous redemption arc. Wardenclyffe, the white pigeon, ozone in Colorado — the deepest emotional pull of any figure.</div>
+      <div class="cc-link">Open character brief →</div>
+    </a>
+
+    <div class="char-card" style="background:var(--surf2);border-style:dashed;opacity:0.7;">
+      <div class="cc-tag">Future expansion</div>
+      <div class="cc-name">Monroe · Hawking</div>
+      <div class="cc-meta"><span class="mch">Status <span>Pending</span></span></div>
+      <div class="cc-blurb">Marilyn Monroe (entertainment) and Stephen Hawking (contemporary science). Both cleared the engagement threshold. Pending full sentiment analysis and qualitative review before adding to the lineup.</div>
+      <div class="cc-link" style="color:var(--muted)">Pending review</div>
+    </div>
+
+  </div>
+
+  <!-- ─────  Update #3 — Curie / model bias context panel  ───── -->
+  <div class="context-panel">
+    <div>
+      <div class="cp-eyebrow">Read this first</div>
+      <div class="cp-h">Why Marie Curie ranks #1 — and what the model is and isn't measuring</div>
+    </div>
+    <div class="cp-body">
+      <p>
+        Marie Curie tops the engagement chart, but she is <strong>not the most universally famous figure</strong>
+        on the page. Einstein, Hawking, and Monroe all enjoy broader name recognition.
+        The model is measuring a narrower question: <em>"On Reddit, how likely is a post about this figure to
+        attract above-average discussion?"</em> That is a willingness-to-talk score, not a brand-recognition score.
+      </p>
+      <p>Three structural reasons Curie scores highest:</p>
+      <ul class="cp-reasons">
+        <li><strong>Reddit's audience over-represents science enthusiasts.</strong> Curie's natural audience lives on the platform we measured. A model trained on TikTok or LinkedIn data would likely produce a different #1.</li>
+        <li><strong>"Women in STEM" is a high-comment topic in 2024-2026.</strong> Posts about Curie generate replies, debate, and personal stories at unusually high rates — boosting comment counts (32.6 per post, dataset-best) more than raw post counts.</li>
+        <li><strong>The dataset has a survivorship effect.</strong> Cleopatra was excluded for controversy risk, Alexander and Washington for polarization. Curie is the highest-engagement figure who also clears every other filter — she wins partly because the harder cases were removed.</li>
+      </ul>
+      <p>
+        The honest read: Curie is a <strong>safe, defensible #1</strong> for an edtech chat product launching in 2026.
+        She is not a claim about who matters most in history. The four-layer methodology was designed to surface
+        figures who are <em>productive to talk to at scale</em>, not the most globally recognized.
+      </p>
+    </div>
+  </div>
+
+  <!-- CHARTS GRID -->
+  <h2 class="section-title">
+    Predicted audience pull — full ranking
+    <span class="section-eyebrow">Logistic-regression model · 87% accuracy</span>
+  </h2>
+  <div class="dash-grid">
+
+    <div class="card dash-card span-2">
+      <div class="card-title">Predicted audience pull · all ranked figures</div>
+      <div class="card-sub">
+        <span class="tip" data-tip="Probability that a Reddit post about this figure performs better than the median post in our 8,726-post dataset. Higher = the audience is more likely to engage.">Audience-pull score</span>
+        from the predictive model — <span style="color:var(--gold-lt)">gold = in lineup</span>,
+        <span style="color:var(--neg)">red = excluded</span>, <span style="color:var(--muted)">dim = pending review</span>.
+      </div>
+      <div class="chart-wrap"><canvas id="cEng"></canvas></div>
+    </div>
+
+    <div class="card dash-card">
+      <div class="card-title">Why high-scorers got cut</div>
+      <div class="card-sub">A high engagement score alone doesn't guarantee a healthy product conversation. The qualitative review catches what the math can't.</div>
+      <div class="prose" style="font-size:13px;flex:1;padding-top:4px">
+        <p><strong style="color:var(--neg)">Alexander the Great (0.71)</strong> — Reddit discussion is dominated by military-conquest debates. Polarizing rather than inspiring.</p>
+        <p><strong style="color:var(--neg)">George Washington (0.70)</strong> — Political polarization risk in a 2026 launch climate. Hard pass.</p>
+        <p><strong style="color:var(--neg)">Cleopatra (0.55)</strong> — Caught in the post-2023 Netflix racial-identity debate. Curie scores nearly as high without the baggage.</p>
+        <p><strong style="color:var(--neg)">Sun Tzu (0.49)</strong> — Engagement is mostly Art of War quotes and gaming references — wouldn't sustain biographical chat.</p>
+      </div>
+    </div>
+
+  </div>
+
+  <h2 class="section-title">
+    Public reception — all 7 launch figures
+    <span class="section-eyebrow">Sentiment on 8,726 posts</span>
+  </h2>
+  <div class="dash-grid">
+
+    <div class="card dash-card">
+      <div class="card-title">How posts read — positive, neutral, negative</div>
+      <div class="card-sub">Share of analyzed posts and comments classified by tone, sorted by positive share.</div>
+      <div class="legend">
+        <div class="legend-item"><div class="ldot" style="background:#6DBF7E"></div>Positive</div>
+        <div class="legend-item"><div class="ldot" style="background:#3A3228;border:1px solid #5A5040"></div>Neutral</div>
+        <div class="legend-item"><div class="ldot" style="background:#D46666"></div>Negative</div>
+      </div>
+      <div class="chart-wrap"><canvas id="cMerged"></canvas></div>
+    </div>
+
+    <div class="card dash-card">
+      <div class="card-title">Net public reception</div>
+      <div class="card-sub">% positive minus % negative. All seven figures lean positive. Curie leads the lineup at +22 points.</div>
+      <div class="chart-wrap"><canvas id="cNet"></canvas></div>
+    </div>
+
+    <div class="card dash-card">
+      <div class="card-title">Positive-to-negative balance</div>
+      <div class="card-sub">For every negative post, how many positive ones the dataset contains. The dashed line marks break-even (1×). Higher = friendlier conversation.</div>
+      <div class="chart-wrap"><canvas id="cRatio"></canvas></div>
+    </div>
+
+    <div class="card dash-card span-2">
+      <div class="card-title">Word-tone vs. context — measurement gap</div>
+      <div class="card-sub">
+        Two sentiment models compared. The fast model reads each word's tone in isolation —
+        superlatives like "historic" or "legendary" register as positive even when used factually.
+        The slower model reads context. Armstrong's 16-point gap is the largest in the dataset:
+        moon-landing posts use heroic language to <em>document</em> events, not to cheer them.
+      </div>
+      <div class="legend">
+        <div class="legend-item"><div class="ldot" style="background:#5B9FE8"></div>Word-tone model (DistilBERT)</div>
+        <div class="legend-item"><div class="ldot" style="background:#6DBF7E"></div>Context-aware model (Gemini LLM)</div>
+      </div>
+      <div class="chart-wrap"><canvas id="cModel"></canvas></div>
+    </div>
+
+  </div>
+
+  <!-- ENGAGEMENT TABLE -->
+  <h2 class="section-title">
+    Full audience-pull ranking — every modeled figure
+    <span class="section-eyebrow">13 figures · 5 in lineup decisions</span>
+  </h2>
+  <div class="card" style="margin-bottom:24px">
+    <table class="eng-table">
+      <thead>
+        <tr>
+          <th>Figure</th>
+          <th class="num">Audience pull</th>
+          <th>Status</th>
+          <th>Why</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class="cut"><td>Alexander the Great</td><td class="num">0.71</td><td><span class="pill neg">excluded</span></td><td>Military conquest debates dominate the conversation</td></tr>
+        <tr class="cut"><td>George Washington</td><td class="num">0.70</td><td><span class="pill neg">excluded</span></td><td>Political polarization risk in 2026</td></tr>
+        <tr><td>Marilyn Monroe</td><td class="num">0.66</td><td><span class="pill muted">future</span></td><td>Pending sentiment + qualitative review</td></tr>
+        <tr><td>Stephen Hawking</td><td class="num">0.64</td><td><span class="pill muted">future</span></td><td>Pending sentiment + qualitative review</td></tr>
+        <tr class="cut"><td>Cleopatra</td><td class="num">0.55</td><td><span class="pill neg">excluded</span></td><td>Post-2023 Netflix racial-identity debate</td></tr>
+        <tr class="in-lineup"><td>Marie Curie</td><td class="num">0.54</td><td><span class="pill pos">in lineup</span></td><td>Most-discussed figure (32.6 comments / post)</td></tr>
+        <tr class="in-lineup"><td>Albert Einstein</td><td class="num">0.52</td><td><span class="pill pos">in lineup</span></td><td>Broad appeal across every community we tested</td></tr>
+        <tr class="cut"><td>Sun Tzu</td><td class="num">0.49</td><td><span class="pill neg">excluded</span></td><td>Quote-driven engagement — wouldn't sustain biographical chat</td></tr>
+        <tr class="in-lineup"><td>Leonardo da Vinci</td><td class="num">0.44</td><td><span class="pill pos">in lineup</span></td><td>Friendliest conversation (2.6× positive); polymath positioning</td></tr>
+        <tr class="in-lineup"><td>William Shakespeare</td><td class="num">0.43</td><td><span class="pill pos">in lineup</span></td><td>Highest qualitative-fit score (8/10) — strongest classroom case</td></tr>
+        <tr class="in-lineup"><td>Neil Armstrong</td><td class="num">0.43</td><td><span class="pill pos">in lineup</span></td><td>Living-memory anchor; moon-dust viral hook</td></tr>
+        <tr class="in-lineup"><td>Nikola Tesla</td><td class="num">0.43</td><td><span class="pill pos">in lineup</span></td><td>Highest share of positive posts; redemption-arc audience</td></tr>
+        <tr class="in-lineup"><td>Michelangelo</td><td class="num">0.41</td><td><span class="pill pos">in lineup</span></td><td>Largest sample (686 posts); "never tasted a tomato" hook</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- ──────────────────────────────────────────────────────────────
+       Update #4 — Marketing strategy (averaged across all 7 figures)
+       ────────────────────────────────────────────────────────────── -->
+  <h2 class="section-title">
+    Marketing strategy
+    <span class="section-eyebrow">Averaged across all 7 figures</span>
+  </h2>
+
+  <div class="mk-pitch">
+    Per-figure differences turned out to be small once we ran the numbers. The shape of each spend curve
+    is essentially the same across the lineup, so we present the lineup-average view here. Every channel
+    plays one of two roles: <strong>awareness</strong> (top of funnel) or <strong>acquisition</strong>
+    (bottom of funnel).
+  </div>
+
+  <div class="mk-curves">
+
+    <div class="mk-curve-card">
+      <div class="mc-eyebrow aware">Awareness · top of funnel</div>
+      <div class="mc-title">Reach you can buy with awareness spend</div>
+      <div class="mc-sub">
+        Estimated relevant impressions per month at each spend level.
+        Curves flatten because every channel hits a saturation point — past a certain spend, you're paying
+        to reach the same people again.
+      </div>
+      <div class="mc-chart-wrap"><canvas id="mkAware"></canvas></div>
+      <div class="mc-takeaway">
+        <strong>Takeaway:</strong> Pinterest delivers the most relevant impressions per dollar across the lineup,
+        followed by TikTok and Twitter / X. All curves saturate near $20K monthly spend.
+      </div>
+    </div>
+
+    <div class="mk-curve-card">
+      <div class="mc-eyebrow acq">Acquisition · bottom of funnel</div>
+      <div class="mc-title">Paying users you can buy with acquisition spend</div>
+      <div class="mc-sub">
+        Expected paying subscribers per month at each spend level. The healthy zone is below
+        <strong>$20 / user</strong> (one-third of lifetime value); break-even is <strong>$61 / user</strong>.
+      </div>
+      <div class="mc-chart-wrap"><canvas id="mkAcq"></canvas></div>
+      <div class="mc-takeaway">
+        <strong>Takeaway:</strong> Google Search is the only channel that reliably clears the $20 target
+        (~$31 per user). YouTube creator sponsorships and podcast host-reads sit in the viable-but-tight
+        $40 – $60 band.
+      </div>
+    </div>
+
+  </div>
+
+  <!-- ──────────────────────────────────────────────────────────────
+       Update #5 — Methodology, tightened to one block
+       ────────────────────────────────────────────────────────────── -->
+  <h2 class="section-title">
+    Methodology
+    <span class="section-eyebrow">How the numbers are built</span>
+  </h2>
+
+  <div class="method-block">
+    <div class="method-grid">
+      <div class="method-col">
+        <h4>The audience-pull score</h4>
+        <p>
+          A statistical model trained on <strong>8,726 Reddit posts</strong> about 53 historical figures.
+          Each figure gets a score between 0 and 1: <strong>0.50 is the average post</strong>;
+          higher means an audience is more likely to engage; lower means the conversation tends to underperform.
+        </p>
+        <p>
+          We picked logistic regression over a neural network because we can <em>see</em> why it predicted
+          what it did — and the output drives a launch decision, so we wanted that.
+        </p>
+      </div>
+      <div class="method-col">
+        <h4>The marketing curves</h4>
+        <p>
+          Each curve combines <strong>industry-standard channel costs</strong> (Hootsuite, WordStream,
+          eMarketer for 2025) with the <strong>character briefs already on file</strong> — age range,
+          interest tags, tone — to estimate reach and acquisition cost at each spend level.
+        </p>
+        <p>
+          Every channel saturates with diminishing returns: the first $5K in TikTok delivers most of the
+          new eyeballs you'll get; the next $5K mostly reaches the same people again.
+        </p>
+      </div>
+      <div class="method-col">
+        <h4>The economics</h4>
+        <p>
+          We assume a $11.99 / month subscription with <strong>6-month average retention</strong>
+          and 85% gross margin → roughly <strong>$61 lifetime profit per user</strong>.
+        </p>
+        <p>
+          A healthy acquisition cost is one-third of lifetime value, or <strong>$20 / user</strong>.
+          Channels above that line still earn their keep — they just earn it on awareness, not direct
+          conversion.
+        </p>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<footer class="site-foot">
+  HistOracle · Character selection backed by sentiment analysis, qualitative review, a predictive engagement model, and a marketing-channel model · April 2026
+</footer>
+
+<script>
+  Chart.defaults.color = '#8A8270';
+  Chart.defaults.borderColor = '#26262E';
+  Chart.defaults.font.family = "-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', sans-serif";
+  Chart.defaults.font.size = 11;
+
+  const CREAM = '#F1E9D5', MUTED = '#8A8270', GOLD = '#D4B25C', POS = '#6DBF7E', NEG = '#D46666';
+
+  const FIGS = [
+    { name: 'Marie Curie',   pos: 37.6, neg: 15.3, neu: 47.0, db: 44.0, texts: 489, eng: 0.539 },
+    { name: 'Tesla',         pos: 35.5, neg: 17.1, neu: 47.4, db: 34.6, texts: 586, eng: 0.426 },
+    { name: 'Da Vinci',      pos: 34.6, neg: 13.4, neu: 52.0, db: 42.5, texts: 636, eng: 0.440 },
+    { name: 'Armstrong',     pos: 34.5, neg: 14.1, neu: 51.4, db: 50.7, texts: 475, eng: 0.430 },
+    { name: 'Michelangelo',  pos: 33.4, neg: 14.0, neu: 52.6, db: 38.8, texts: 686, eng: 0.411 },
+    { name: 'Shakespeare',   pos: 25.4, neg: 17.0, neu: 57.6, db: 37.0, texts: 570, eng: 0.433 },
+    { name: 'Einstein',      pos: 25.1, neg: 16.9, neu: 58.0, db: 35.2, texts: 633, eng: 0.515 },
+  ];
+
+  const ENG_ALL = [
+    { name: 'Alexander the Great', eng: 0.705, s: 'cut' },
+    { name: 'George Washington',   eng: 0.697, s: 'cut' },
+    { name: 'Marilyn Monroe',      eng: 0.662, s: 'fut' },
+    { name: 'Stephen Hawking',     eng: 0.635, s: 'fut' },
+    { name: 'Cleopatra',           eng: 0.549, s: 'cut' },
+    { name: 'Marie Curie',         eng: 0.539, s: 'in'  },
+    { name: 'Einstein',            eng: 0.515, s: 'in'  },
+    { name: 'Sun Tzu',             eng: 0.494, s: 'cut' },
+    { name: 'Da Vinci',            eng: 0.440, s: 'in'  },
+    { name: 'Shakespeare',         eng: 0.433, s: 'in'  },
+    { name: 'Armstrong',           eng: 0.430, s: 'in'  },
+    { name: 'Tesla',               eng: 0.426, s: 'in'  },
+    { name: 'Michelangelo',        eng: 0.411, s: 'in'  },
+  ];
+
+  const engColor = s => s === 'in' ? GOLD : s === 'cut' ? NEG : '#6B5828';
+  const vLine = x => ({ afterDraw(chart) {
+    const { ctx, scales: { x: xs, y: ys } } = chart;
+    if (!xs) return;
+    const px = xs.getPixelForValue(x);
+    ctx.save(); ctx.setLineDash([4,3]); ctx.strokeStyle='#6B5828'; ctx.lineWidth=1;
+    ctx.beginPath(); ctx.moveTo(px,ys.top); ctx.lineTo(px,ys.bottom); ctx.stroke(); ctx.restore();
+  }});
+
+  new Chart(document.getElementById('cEng'), {
+    type: 'bar',
+    data: {
+      labels: ENG_ALL.map(f => f.name),
+      datasets: [{ data: ENG_ALL.map(f => f.eng),
+        backgroundColor: ENG_ALL.map(f => engColor(f.s)+'66'),
+        borderColor: ENG_ALL.map(f => engColor(f.s)),
+        borderWidth:1.2, borderRadius:4 }]
+    },
+    options: { indexAxis:'y', responsive:true, maintainAspectRatio:false,
+      plugins:{ legend:{display:false},
+        tooltip:{callbacks:{label:c=>'  Audience pull: '+c.parsed.x.toFixed(2)+' / 1.00'}} },
+      scales:{ x:{min:0,max:0.8,grid:{color:'#1E1A12'},ticks:{color:MUTED}},
+               y:{grid:{display:false},ticks:{color:CREAM,font:{size:11}}} }
+    }
+  });
+
+  new Chart(document.getElementById('cMerged'), {
+    type: 'bar',
+    data: {
+      labels: FIGS.map(f => f.name),
+      datasets: [
+        { label:'Positive', data:FIGS.map(f=>f.pos), backgroundColor:POS+'88', borderColor:POS, borderWidth:1 },
+        { label:'Neutral',  data:FIGS.map(f=>f.neu), backgroundColor:'#3A322888', borderColor:'#5A5040', borderWidth:1 },
+        { label:'Negative', data:FIGS.map(f=>f.neg), backgroundColor:NEG+'88', borderColor:NEG, borderWidth:1 },
+      ]
+    },
+    options: { indexAxis:'y', responsive:true, maintainAspectRatio:false,
+      plugins:{ legend:{display:false}, tooltip:{callbacks:{label:c=>`  ${c.dataset.label}: ${c.parsed.x}%`}} },
+      scales:{ x:{stacked:true,min:0,max:100,grid:{color:'#1E1A12'},ticks:{color:MUTED,callback:v=>v+'%'}},
+               y:{stacked:true,grid:{display:false},ticks:{color:CREAM,font:{size:11}}} }
+    }
+  });
+
+  const netFigs = [...FIGS].map(f=>({...f,net:+(f.pos-f.neg).toFixed(1)})).sort((a,b)=>b.net-a.net);
+  new Chart(document.getElementById('cNet'), {
+    type: 'bar',
+    data: { labels:netFigs.map(f=>f.name),
+      datasets:[{ data:netFigs.map(f=>f.net),
+        backgroundColor:netFigs.map(()=>GOLD+'66'),
+        borderColor:GOLD, borderWidth:1, borderRadius:3 }] },
+    options: { indexAxis:'y', responsive:true, maintainAspectRatio:false,
+      plugins:{ legend:{display:false},
+        tooltip:{callbacks:{label:c=>`  +${c.parsed.x} points net positive`}} },
+      scales:{ x:{min:0,max:26,grid:{color:'#1E1A12'},ticks:{color:MUTED,callback:v=>'+'+v+' pts'}},
+               y:{grid:{display:false},ticks:{color:CREAM,font:{size:11}}} }
+    }
+  });
+
+  const rf = [...FIGS].sort((a,b)=>(b.pos/b.neg)-(a.pos/a.neg));
+  const ratios = rf.map(f=>+(f.pos/f.neg).toFixed(2));
+  new Chart(document.getElementById('cRatio'), {
+    type: 'bar',
+    data: { labels:rf.map(f=>f.name),
+      datasets:[{ data:ratios, backgroundColor:GOLD+'66', borderColor:GOLD, borderWidth:1, borderRadius:4 }] },
+    options: { indexAxis:'y', responsive:true, maintainAspectRatio:false,
+      plugins:{ legend:{display:false},
+        tooltip:{callbacks:{label:c=>`  ${c.parsed.x}× more positive than negative`}} },
+      scales:{ x:{min:0,max:3,grid:{color:'#1E1A12'},ticks:{color:MUTED,callback:v=>v+'×'}},
+               y:{grid:{display:false},ticks:{color:CREAM,font:{size:11}}} }
+    }, plugins:[vLine(1.0)]
+  });
+
+  new Chart(document.getElementById('cModel'), {
+    type: 'bar',
+    data: {
+      labels: FIGS.map(f=>f.name),
+      datasets: [
+        { label:'Word-tone model', data:FIGS.map(f=>f.db), backgroundColor:'#5B9FE844', borderColor:'#5B9FE8', borderWidth:1.5, borderRadius:3 },
+        { label:'Context-aware model', data:FIGS.map(f=>f.pos), backgroundColor:POS+'44', borderColor:POS, borderWidth:1.5, borderRadius:3 }
+      ]
+    },
+    options: { responsive:true, maintainAspectRatio:false,
+      plugins:{ legend:{display:false},
+        tooltip:{callbacks:{label:c=>`  ${c.dataset.label}: ${c.parsed.y}%`}} },
+      scales:{ x:{grid:{display:false},ticks:{color:CREAM,font:{size:11}}},
+               y:{min:0,max:60,grid:{color:'#1E1A12'},ticks:{color:MUTED,callback:v=>v+'%'}} }
+    }
+  });
+
+  // ─────────────────────────────────────────────────────────────
+  // Marketing — averaged spend curves across all 7 figures.
+  // Source: per-character marketing analyses; values pre-averaged.
+  // ─────────────────────────────────────────────────────────────
+  const SPEND = [0, 2500, 5000, 7500, 10000, 12500, 15000, 17500, 20000, 22500, 25000];
+
+  // Lineup-average awareness reach (relevant impressions, in thousands)
+  const AWARE_AVG = {
+    'Pinterest ads':       [0, 374, 648, 848, 995, 1102, 1181, 1238, 1280, 1311, 1333],
+    'TikTok ads':          [0, 289, 500, 655, 768, 851, 911, 956, 988, 1012, 1029],
+    'Twitter / X ads':     [0, 283, 489, 640, 751, 832, 891, 935, 966, 989, 1006],
+    'Meta feed ads':       [0, 248, 430, 563, 660, 731, 783, 821, 849, 870, 884],
+    'Instagram Reels':     [0, 247, 427, 559, 656, 726, 778, 816, 844, 864, 879],
+    'YouTube pre-roll':    [0, 237, 411, 538, 631, 699, 748, 785, 811, 831, 845],
+  };
+
+  // Lineup-average acquisition output (paying users / month)
+  const ACQ_AVG = {
+    'Google Search':         [0, 73, 132, 180, 219, 250, 276, 297, 313, 327, 338],
+    'YouTube sponsorship':   [0, 45, 82, 112, 136, 156, 172, 185, 195, 204, 211],
+    'Podcast host-read':     [0, 37, 67, 92, 112, 128, 141, 152, 160, 167, 173],
+    'SEO content':           [0, 36, 66, 90, 109, 125, 138, 148, 156, 163, 169],
+    'Education trade press': [0, 13, 23, 31, 38, 44, 48, 52, 55, 57, 59],
+  };
+
+  const PALETTE = ['#D4B25C', '#6DBF7E', '#5B9FE8', '#E0A870', '#A78BFA', '#60C8B0'];
+
+  function makeLines(obj) {
+    return Object.keys(obj).map((label, i) => ({
+      label,
+      data: obj[label],
+      borderColor: PALETTE[i % PALETTE.length],
+      backgroundColor: PALETTE[i % PALETTE.length] + '20',
+      borderWidth: 2.2,
+      tension: 0.32,
+      pointRadius: 0,
+      pointHoverRadius: 5,
+      pointHoverBackgroundColor: PALETTE[i % PALETTE.length],
+    }));
+  }
+
+  const baseOpts = (yTitle, fmt) => ({
+    responsive: true, maintainAspectRatio: false,
+    interaction: { mode: 'index', intersect: false },
+    plugins: {
+      legend: {
+        position: 'bottom',
+        labels: { color: '#F1E9D5', font: { size: 11 }, boxWidth: 14, padding: 12, usePointStyle: true, pointStyle: 'rectRounded' }
+      },
+      tooltip: {
+        titleColor: '#D4B25C',
+        bodyColor: '#F1E9D5',
+        backgroundColor: '#08080A',
+        borderColor: '#33333D',
+        borderWidth: 1,
+        padding: 10,
+        callbacks: {
+          title: items => '$' + SPEND[items[0].dataIndex].toLocaleString() + ' / month',
+          label: c => `  ${c.dataset.label}: ${fmt(c.parsed.y)}`,
+        }
+      }
+    },
+    scales: {
+      x: {
+        title: { display: true, text: 'Monthly spend per figure', color: '#8A8270', font: { size: 11, weight: '600' } },
+        ticks: { color: '#8A8270', callback: v => '$' + (SPEND[v]/1000) + 'k' },
+        grid: { color: '#1A1A20' }
+      },
+      y: {
+        title: { display: true, text: yTitle, color: '#8A8270', font: { size: 11, weight: '600' } },
+        ticks: { color: '#8A8270' },
+        grid: { color: '#1A1A20' },
+        beginAtZero: true
+      }
+    }
+  });
+
+  new Chart(document.getElementById('mkAware'), {
+    type: 'line',
+    data: { labels: SPEND.map((_, i) => i), datasets: makeLines(AWARE_AVG) },
+    options: baseOpts('Relevant impressions / month (thousands)',
+                      v => Math.round(v).toLocaleString() + 'k impressions')
+  });
+
+  new Chart(document.getElementById('mkAcq'), {
+    type: 'line',
+    data: { labels: SPEND.map((_, i) => i), datasets: makeLines(ACQ_AVG) },
+    options: baseOpts('Paying users / month',
+                      v => Math.round(v).toLocaleString() + ' paying users')
+  });
+</script>
+
+<script src="/static/chatbot.js?v=3"></script>
+</body>
+</html>

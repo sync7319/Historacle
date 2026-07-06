@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Leonardo da Vinci — HistOracle</title>
+  <link rel="stylesheet" href="/static/site.css?v=3" />
+  <link rel="stylesheet" href="/static/chatbot.css?v=3" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+</head>
+<body data-character="davinci">
+
+<nav class="site-nav">
+  <a href="/" class="brand">Hist<em>Oracle</em></a>
+  <span class="nav-sep">|</span>
+  <a href="/" class="nav-link">Dashboard</a>
+  <a href="/characters/einstein" class="nav-link">Einstein</a>
+  <a href="/characters/shakespeare" class="nav-link">Shakespeare</a>
+  <a href="/characters/davinci" class="nav-link active">Da Vinci</a>
+  <a href="/characters/armstrong" class="nav-link">Armstrong</a>
+  <a href="/characters/michelangelo" class="nav-link">Michelangelo</a>
+  <a href="/characters/curie" class="nav-link">Curie</a>
+  <a href="/characters/tesla" class="nav-link">Tesla</a>
+  <span class="nav-spacer"></span>
+  <span class="nav-tag">7 figures · 8,726 posts · 87.4% ROC AUC</span>
+</nav>
+
+<div class="char-dash">
+
+  <div class="char-dash-hero">
+    <div class="cdh-info">
+      <div class="cdh-eyebrow">Art · Science · Engineering · Design</div>
+      <div class="cdh-name">Leonardo da Vinci</div>
+      <div class="cdh-tag">Best positive-to-negative ratio in the entire dataset (2.6×). Lowest negative % in the lineup at 13.4%. The original full-stack mind — serves art, engineering, science, and design audiences simultaneously. No other figure unlocks four professional segments at once.</div>
+    </div>
+    <div class="cdh-kpis">
+      <div class="stat">
+        <div class="stat-label">Audience pull</div>
+        <div class="stat-value qual">Steady cross-audience</div>
+        <div class="stat-sub">Score <span class="num">0.44 / 1.0</span> · serves art, science, and design audiences in parallel</div>
+      </div>
+      <div class="stat">
+        <div class="stat-label">Friendliest conversation</div>
+        <div class="stat-value qual">Best in lineup</div>
+        <div class="stat-sub"><span class="num">2.6 positive posts</span> per negative one · only <span class="num">13%</span> of posts read negative</div>
+      </div>
+      <div class="stat">
+        <div class="stat-label">Public reception</div>
+        <div class="stat-value qual">Strongly positive</div>
+        <div class="stat-sub">Skews positive by <span class="num">21 points</span> — 35% positive vs. 13% negative</div>
+      </div>
+      <div class="stat">
+        <div class="stat-label">Source depth</div>
+        <div class="stat-value qual">Polymath archive</div>
+        <div class="stat-sub"><span class="num">636</span> posts analyzed · <span class="num">7,200+</span> surviving notebook pages on file</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="char-dash-mid">
+    <div class="chart-card">
+      <div class="ct-title">Sentiment breakdown · 636 texts</div>
+      <div class="ct-sub">LLM (Gemini) classification — % of analyzed posts and comments</div>
+      <div class="ct-wrap"><canvas id="cSent"></canvas></div>
+    </div>
+    <div class="chart-card">
+      <div class="ct-title">Sensory profile · relative intensity</div>
+      <div class="ct-sub">Five-sense weight based on documented biographical detail and chat potential</div>
+      <div class="ct-wrap"><canvas id="cRadar"></canvas></div>
+    </div>
+  </div>
+
+  <div class="char-dash-senses">
+    <div class="sense-tile">
+      <div class="st-icon">👁</div>
+      <span class="st-label">Sight</span>
+      <ul class="st-items">
+        <li>~7,200 surviving notebook pages — drawings + mirror writing</li>
+        <li>Florentine golden-hour light — the obsession behind sfumato</li>
+        <li>The Last Supper deteriorating as he watched (wrong technique)</li>
+        <li>The Mona Lisa, unfinished on his easel for 16 years until death</li>
+      </ul>
+    </div>
+    <div class="sense-tile">
+      <div class="st-icon">👂</div>
+      <span class="st-label">Sound</span>
+      <ul class="st-items">
+        <li>Pen scratching — left-handed, right-to-left, mirror script</li>
+        <li>Birds — he bought caged ones at market just to release them</li>
+        <li>Florence baptistery and Milan Cathedral bells</li>
+        <li>Workshop hum — apprentices grinding pigment, prepping panels</li>
+      </ul>
+    </div>
+    <div class="sense-tile">
+      <div class="st-icon">👃</div>
+      <span class="st-label">Smell</span>
+      <ul class="st-items">
+        <li>Linseed and walnut oil — paint binders he kept experimenting with</li>
+        <li>Pigment grinding — lapis lazuli, vermillion, lead white</li>
+        <li>Beeswax (he made his own candles for night work)</li>
+        <li>Anatomy work — dissected 30+ corpses, often by candlelight</li>
+      </ul>
+    </div>
+    <div class="sense-tile">
+      <div class="st-icon">✋</div>
+      <span class="st-label">Touch</span>
+      <ul class="st-items">
+        <li>Vellum — stretched calf skin for his more important notebooks</li>
+        <li>Wet plaster of frescoes (briefly — his technique kept failing)</li>
+        <li>Charcoal — black on his fingers, permanently</li>
+        <li>Wax for lost-wax bronze casting experiments</li>
+      </ul>
+    </div>
+    <div class="sense-tile">
+      <div class="st-icon">👅</div>
+      <span class="st-label">Taste</span>
+      <ul class="st-items">
+        <li><strong>Vegetarian</strong> — documented; he freed caged birds he could've eaten</li>
+        <li>Tuscan vegetables — fennel, artichokes, fava beans, chestnuts</li>
+        <li>Pane sciocco — Tuscan saltless bread</li>
+        <li>Olive oil from the family estate; moderate wine</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="char-dash-angles">
+    <div class="angle-card">
+      <div class="ac-title">The original full-stack mind</div>
+      <div class="ac-body">Launch positioning writes itself — "talk to the original full-stack mind." Engineering, designer, art, and science audiences all at once. No other figure in the lineup does this.</div>
+    </div>
+    <div class="angle-card">
+      <div class="ac-title">Notebook fetishism</div>
+      <div class="ac-body">Codex Atlanticus, Codex Leicester (Bill Gates owns it). A whole aesthetic around mirror writing and Renaissance design. The chatbot can surface notebook sketches inline — viral content unlock.</div>
+    </div>
+    <div class="angle-card">
+      <div class="ac-title">Tech + Italian food crossover</div>
+      <div class="ac-body">Engineering schools love him. Surgical robots are named after him. Gates owns his notebook. For launch: Tuscan pane sciocco, fava beans, olive oil tasting — vegetarian, photographs well.</div>
+    </div>
+    <div class="angle-card">
+      <div class="ac-title">Warm visual identity</div>
+      <div class="ac-body">Golden-hour Tuscan light. Ochre, olive, terra cotta. Da Vinci is the warm end of the lineup's palette — direct contrast to Curie's cold-lab-glow aesthetic. Uffizi + Pinacoteca partnerships.</div>
+    </div>
+  </div>
+
+</div>
+<footer class="site-foot">
+  HistOracle · Leonardo da Vinci · P/N 2.6× · Engagement 0.440 · April 2026
+</footer>
+
+<script>
+  Chart.defaults.color='#7A6E58'; Chart.defaults.borderColor='#231F17';
+  Chart.defaults.font.family="'Georgia', serif"; Chart.defaults.font.size=10;
+  const GOLD='#C9A84C',POS='#6DBF7E',NEG='#C85C5C',MUTED='#7A6E58',CREAM='#EDE0C4';
+
+  new Chart(document.getElementById('cSent'),{
+    type:'bar',
+    data:{labels:['Positive','Neutral','Negative'],datasets:[{data:[34.6,52.0,13.4],backgroundColor:[POS+'88','#3A322888',NEG+'88'],borderColor:[POS,'#5A5040',NEG],borderWidth:1,borderRadius:4}]},
+    options:{indexAxis:'y',responsive:true,maintainAspectRatio:false,
+      plugins:{legend:{display:false},tooltip:{callbacks:{label:c=>'  '+c.parsed.x+'%'}}},
+      scales:{x:{min:0,max:70,grid:{color:'#1E1A12'},ticks:{color:MUTED,callback:v=>v+'%'}},y:{grid:{display:false},ticks:{color:CREAM,font:{size:11}}}}}
+  });
+
+  new Chart(document.getElementById('cRadar'),{
+    type:'radar',
+    data:{labels:['Sight','Sound','Smell','Touch','Taste'],datasets:[{data:[9,7,8,9,7],backgroundColor:GOLD+'22',borderColor:GOLD,borderWidth:1.5,pointBackgroundColor:GOLD,pointRadius:3}]},
+    options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false}},
+      scales:{r:{min:0,max:10,grid:{color:'#231F17'},angleLines:{color:'#231F17'},pointLabels:{color:CREAM,font:{size:11}},ticks:{display:false}}}}
+  });
+</script>
+
+<script src="/static/chatbot.js?v=3"></script>
+</body>
+</html>

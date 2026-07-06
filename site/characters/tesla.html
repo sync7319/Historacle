@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nikola Tesla — HistOracle</title>
+  <link rel="stylesheet" href="/static/site.css?v=3" />
+  <link rel="stylesheet" href="/static/chatbot.css?v=3" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+</head>
+<body data-character="tesla">
+
+<nav class="site-nav">
+  <a href="/" class="brand">Hist<em>Oracle</em></a>
+  <span class="nav-sep">|</span>
+  <a href="/" class="nav-link">Dashboard</a>
+  <a href="/characters/einstein" class="nav-link">Einstein</a>
+  <a href="/characters/shakespeare" class="nav-link">Shakespeare</a>
+  <a href="/characters/davinci" class="nav-link">Da Vinci</a>
+  <a href="/characters/armstrong" class="nav-link">Armstrong</a>
+  <a href="/characters/michelangelo" class="nav-link">Michelangelo</a>
+  <a href="/characters/curie" class="nav-link">Curie</a>
+  <a href="/characters/tesla" class="nav-link active">Tesla</a>
+  <span class="nav-spacer"></span>
+  <span class="nav-tag">7 figures · 8,726 posts · 87.4% ROC AUC</span>
+</nav>
+
+<div class="char-dash">
+
+  <div class="char-dash-hero">
+    <div class="cdh-info">
+      <div class="cdh-eyebrow">Engineering · Electricity · Redemption Arc</div>
+      <div class="cdh-name">Nikola Tesla</div>
+      <div class="cdh-tag">Highest absolute positive sentiment in the lineup (35.5%). Tesla lost his cultural battle to Edison in his lifetime, and the internet gave him a posthumous redemption. Wardenclyffe, the white pigeon, ozone in Colorado — the deepest emotional pull of any figure on the lineup.</div>
+    </div>
+    <div class="cdh-kpis">
+      <div class="stat">
+        <div class="stat-label">Audience pull</div>
+        <div class="stat-value qual">Cult following, maker-led</div>
+        <div class="stat-sub">Score <span class="num">0.43 / 1.0</span> · the deepest emotional pull of any figure in the lineup</div>
+      </div>
+      <div class="stat">
+        <div class="stat-label">Most-positive figure</div>
+        <div class="stat-value qual">36% of posts read positive</div>
+        <div class="stat-sub">Highest absolute share of positive posts in the lineup — a rare posthumous redemption arc</div>
+      </div>
+      <div class="stat">
+        <div class="stat-label">Public reception</div>
+        <div class="stat-value qual">Strongly positive</div>
+        <div class="stat-sub">Skews positive by <span class="num">18 points</span> — passionate fanbase, vocal critics balance out</div>
+      </div>
+      <div class="stat">
+        <div class="stat-label">Conversation theme</div>
+        <div class="stat-value qual">"The forgotten genius"</div>
+        <div class="stat-sub"><span class="num">586</span> posts analyzed · Edison rivalry and Wardenclyffe dominate the discussion</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="char-dash-mid">
+    <div class="chart-card">
+      <div class="ct-title">Sentiment breakdown · 586 texts</div>
+      <div class="ct-sub">LLM (Gemini) classification — % of analyzed posts and comments</div>
+      <div class="ct-wrap"><canvas id="cSent"></canvas></div>
+    </div>
+    <div class="chart-card">
+      <div class="ct-title">Sensory profile · relative intensity</div>
+      <div class="ct-sub">Five-sense weight based on documented biographical detail and chat potential</div>
+      <div class="ct-wrap"><canvas id="cRadar"></canvas></div>
+    </div>
+  </div>
+
+  <div class="char-dash-senses">
+    <div class="sense-tile">
+      <div class="st-icon">👁</div>
+      <span class="st-label">Sight</span>
+      <ul class="st-items">
+        <li>Long-exposure photos — Tesla seated reading while 12-foot lightning bolts arc around him</li>
+        <li>Blue-violet glow of Geissler tubes in his lab</li>
+        <li>The 187-foot Wardenclyffe Tower on Long Island, never finished</li>
+        <li>New Yorker hotel suite at his death — pigeon notes, careful newspaper piles</li>
+      </ul>
+    </div>
+    <div class="sense-tile">
+      <div class="st-icon">👂</div>
+      <span class="st-label">Sound</span>
+      <ul class="st-items">
+        <li>Tesla coils discharging — stood in front of one throwing 12-foot bolts</li>
+        <li><strong>The 60 Hz hum of AC current</strong> — his gift to the modern world, everywhere now</li>
+        <li>Pigeon coo — he kept them in his hotel; loved one specific white pigeon</li>
+        <li>Wardenclyffe transformer humming on the few occasions he could power it</li>
+      </ul>
+    </div>
+    <div class="sense-tile">
+      <div class="st-icon">👃</div>
+      <span class="st-label">Smell</span>
+      <ul class="st-items">
+        <li><strong>Ozone</strong> — high-voltage AC discharge filling Colorado Springs in 1899; thick, sweet, headache-inducing</li>
+        <li>Hot copper, burnt insulation — the lab signature</li>
+        <li>Smiljan, Croatia birthplace — pine forests, hay, woodsmoke</li>
+        <li>Coffee — he drank gallons; claimed to feel the electrons in it</li>
+      </ul>
+    </div>
+    <div class="sense-tile">
+      <div class="st-icon">✋</div>
+      <span class="st-label">Touch</span>
+      <ul class="st-items">
+        <li>He refused to touch round objects; needed exactly 18 napkins at every meal</li>
+        <li>Miles of copper wire wound by hand in his labs</li>
+        <li>Cufflinks and starched collars — immaculately dressed even in poverty</li>
+        <li>Cold of New York winters, pacing Bryant Park feeding pigeons</li>
+      </ul>
+    </div>
+    <div class="sense-tile">
+      <div class="st-icon">👅</div>
+      <span class="st-label">Taste</span>
+      <ul class="st-items">
+        <li>Croatian/Serbian food — cevapi, ajvar, kajmak</li>
+        <li>Warm milk — a glass before bed every night</li>
+        <li>Coffee and tea; no alcohol after he gave it up at midlife</li>
+        <li>At the end: milk and crackers at the New Yorker, almost nothing else</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="char-dash-angles">
+    <div class="angle-card">
+      <div class="ac-title">The redemption arc</div>
+      <div class="ac-body">Tesla lost his cultural battle to Edison in life. The internet gave him a posthumous revival. Marketing line: "the genius the world didn't deserve, until now." Deepest emotional arc in the lineup.</div>
+    </div>
+    <div class="angle-card">
+      <div class="ac-title">Maker + engineering audience</div>
+      <div class="ac-body">Tesla coil hobbyists, electrical engineering students, ham radio operators, robotics clubs. Partnership potential with maker spaces, hackathons, IEEE student chapters. Aligned audience with real budget.</div>
+    </div>
+    <div class="angle-card">
+      <div class="ac-title">The white pigeon</div>
+      <div class="ac-body">He loved a specific white pigeon "as a man loves a woman." Fed pigeons in Bryant Park alone in his final years. The most humanizing detail in his biography — viral content, unexpected emotional anchor for a "mad scientist" figure.</div>
+    </div>
+    <div class="angle-card">
+      <div class="ac-title">Wardenclyffe + tech press</div>
+      <div class="ac-body">Wardenclyffe is now a museum (rescued by an Oatmeal crowdfunding campaign in 2013). Partnership with Tesla Science Center is obvious. Every Tesla anniversary gets tech-press coverage — the chatbot is the best quote machine for that cycle.</div>
+    </div>
+  </div>
+
+</div>
+<footer class="site-foot">
+  HistOracle · Nikola Tesla · Engagement 0.426 · 35.5% positive · April 2026
+</footer>
+
+<script>
+  Chart.defaults.color='#7A6E58'; Chart.defaults.borderColor='#231F17';
+  Chart.defaults.font.family="'Georgia', serif"; Chart.defaults.font.size=10;
+  const GOLD='#C9A84C',POS='#6DBF7E',NEG='#C85C5C',MUTED='#7A6E58',CREAM='#EDE0C4';
+
+  new Chart(document.getElementById('cSent'),{
+    type:'bar',
+    data:{labels:['Positive','Neutral','Negative'],datasets:[{data:[35.5,47.4,17.1],backgroundColor:[POS+'88','#3A322888',NEG+'88'],borderColor:[POS,'#5A5040',NEG],borderWidth:1,borderRadius:4}]},
+    options:{indexAxis:'y',responsive:true,maintainAspectRatio:false,
+      plugins:{legend:{display:false},tooltip:{callbacks:{label:c=>'  '+c.parsed.x+'%'}}},
+      scales:{x:{min:0,max:70,grid:{color:'#1E1A12'},ticks:{color:MUTED,callback:v=>v+'%'}},y:{grid:{display:false},ticks:{color:CREAM,font:{size:11}}}}}
+  });
+
+  new Chart(document.getElementById('cRadar'),{
+    type:'radar',
+    data:{labels:['Sight','Sound','Smell','Touch','Taste'],datasets:[{data:[9,8,9,6,4],backgroundColor:GOLD+'22',borderColor:GOLD,borderWidth:1.5,pointBackgroundColor:GOLD,pointRadius:3}]},
+    options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false}},
+      scales:{r:{min:0,max:10,grid:{color:'#231F17'},angleLines:{color:'#231F17'},pointLabels:{color:CREAM,font:{size:11}},ticks:{display:false}}}}
+  });
+</script>
+
+<script src="/static/chatbot.js?v=3"></script>
+</body>
+</html>

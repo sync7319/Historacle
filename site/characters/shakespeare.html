@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>William Shakespeare — HistOracle</title>
+  <link rel="stylesheet" href="/static/site.css?v=3" />
+  <link rel="stylesheet" href="/static/chatbot.css?v=3" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+</head>
+<body data-character="shakespeare">
+
+<nav class="site-nav">
+  <a href="/" class="brand">Hist<em>Oracle</em></a>
+  <span class="nav-sep">|</span>
+  <a href="/" class="nav-link">Dashboard</a>
+  <a href="/characters/einstein" class="nav-link">Einstein</a>
+  <a href="/characters/shakespeare" class="nav-link active">Shakespeare</a>
+  <a href="/characters/davinci" class="nav-link">Da Vinci</a>
+  <a href="/characters/armstrong" class="nav-link">Armstrong</a>
+  <a href="/characters/michelangelo" class="nav-link">Michelangelo</a>
+  <a href="/characters/curie" class="nav-link">Curie</a>
+  <a href="/characters/tesla" class="nav-link">Tesla</a>
+  <span class="nav-spacer"></span>
+  <span class="nav-tag">7 figures · 8,726 posts · 87.4% ROC AUC</span>
+</nav>
+
+<div class="char-dash">
+
+  <div class="char-dash-hero">
+    <div class="cdh-info">
+      <div class="cdh-eyebrow">Literature · Theatre · Education</div>
+      <div class="cdh-name">William Shakespeare</div>
+      <div class="cdh-tag">Highest Nemotron suitability in the lineup (8/10). The authorship debate is productive controversy — engaging with it is good for the product, not a liability. Every English-speaking high school on earth is the direct edtech pitch.</div>
+    </div>
+    <div class="cdh-kpis">
+      <div class="stat">
+        <div class="stat-label">Audience pull</div>
+        <div class="stat-value qual">Strong cross-era appeal</div>
+        <div class="stat-sub">Score <span class="num">0.43 / 1.0</span> · every English class in the world is the direct edtech pitch</div>
+      </div>
+      <div class="stat">
+        <div class="stat-label">Public reception</div>
+        <div class="stat-value qual">Net positive, debate-driven</div>
+        <div class="stat-sub">Skews positive by <span class="num">8 points</span> — authorship debate generates productive controversy</div>
+      </div>
+      <div class="stat">
+        <div class="stat-label">Conversation theme</div>
+        <div class="stat-value qual">"Did he write it?"</div>
+        <div class="stat-sub"><span class="num">570</span> posts analyzed · authorship debate dominates and helps the product</div>
+      </div>
+      <div class="stat">
+        <div class="stat-label">Day-1 launch readiness</div>
+        <div class="stat-value qual">Highest in lineup</div>
+        <div class="stat-sub">Qualitative review: <span class="num">8 / 10</span> · the strongest classroom-fit profile we measured</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="char-dash-mid">
+    <div class="chart-card">
+      <div class="ct-title">Sentiment breakdown · 570 texts</div>
+      <div class="ct-sub">LLM (Gemini) classification — % of analyzed posts and comments</div>
+      <div class="ct-wrap"><canvas id="cSent"></canvas></div>
+    </div>
+    <div class="chart-card">
+      <div class="ct-title">Sensory profile · relative intensity</div>
+      <div class="ct-sub">Five-sense weight based on documented biographical detail and chat potential</div>
+      <div class="ct-wrap"><canvas id="cRadar"></canvas></div>
+    </div>
+  </div>
+
+  <div class="char-dash-senses">
+    <div class="sense-tile">
+      <div class="st-icon">👁</div>
+      <span class="st-label">Sight</span>
+      <ul class="st-items">
+        <li>Six surviving signatures — all spelled differently</li>
+        <li>The First Folio, printed 7 years after his death</li>
+        <li>The Globe — wooden O, open roof, zodiac-painted heavens</li>
+        <li>His grave: "good frend for Iesvs sake forbeare"</li>
+      </ul>
+    </div>
+    <div class="sense-tile">
+      <div class="st-icon">👂</div>
+      <span class="st-label">Sound</span>
+      <ul class="st-items">
+        <li>Iambic pentameter spoken live to 3,000 people, unamplified</li>
+        <li>Groundlings heckling, cheering, throwing things</li>
+        <li>Lutes, viols, recorders — most plays had songs</li>
+        <li>Bear-baiting pits next door at the Bear Garden</li>
+      </ul>
+    </div>
+    <div class="sense-tile">
+      <div class="st-icon">👃</div>
+      <span class="st-label">Smell</span>
+      <ul class="st-items">
+        <li>3,000 unwashed bodies in the Globe in summer</li>
+        <li>Roasting hazelnuts at vendor stalls; ale everywhere</li>
+        <li>Tallow candles at Blackfriars indoor performances</li>
+        <li>His father's glove workshop — tanned leather, lime, hides</li>
+      </ul>
+    </div>
+    <div class="sense-tile">
+      <div class="st-icon">✋</div>
+      <span class="st-label">Touch</span>
+      <ul class="st-items">
+        <li>Quill on paper — iron-gall ink, sharp and metallic</li>
+        <li>Velvet doublet of a man grown wealthy from theatre</li>
+        <li>Wedding ring (married Anne Hathaway, she was 26, he 18)</li>
+        <li>Cool stone of Holy Trinity — baptized and buried 52 years apart</li>
+      </ul>
+    </div>
+    <div class="sense-tile">
+      <div class="st-icon">👅</div>
+      <span class="st-label">Taste</span>
+      <ul class="st-items">
+        <li>Mutton pies, capons, bread trenchers used as plates</li>
+        <li>Oysters — cheap, abundant; the poor ate oysters</li>
+        <li>Sack — sweet sherry, what Falstaff drinks</li>
+        <li>Small beer all day instead of unsafe Thames water</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="char-dash-angles">
+    <div class="angle-card">
+      <div class="ac-title">Authorship debate = marketing gold</div>
+      <div class="ac-body">Rare case where controversy is good for the product. The chatbot takes a clear position (he did write the plays), explains why, and converts skeptics into curious users. Engagement writes itself.</div>
+    </div>
+    <div class="angle-card">
+      <div class="ac-title">Strongest edtech pitch in lineup</div>
+      <div class="ac-body">Every English-speaking high school student reads him and finds him hard. HistOracle translates lines in real time, walks through scenes, explains the jokes. Direct licensing pitch to education platforms.</div>
+    </div>
+    <div class="angle-card">
+      <div class="ac-title">TikTok — the dirty puns</div>
+      <div class="ac-body">Shakespeare wrote some of the dirtiest puns in the English language and they all flew over your teacher's head. The chatbot explains them. Perfect short-form content angle — instant virality.</div>
+    </div>
+    <div class="angle-card">
+      <div class="ac-title">Theatre + pub launch event</div>
+      <div class="ac-body">RSC, Globe Theatre tours, Stratford-upon-Avon, US Shakespeare festivals. Launch event: Elizabethan tavern menu — mutton pies, sack, small beer. Easy, photographs well, has a press story.</div>
+    </div>
+  </div>
+
+</div>
+<footer class="site-foot">
+  HistOracle · William Shakespeare · Engagement 0.433 · Nemotron 8/10 · April 2026
+</footer>
+
+<script>
+  Chart.defaults.color = '#7A6E58';
+  Chart.defaults.borderColor = '#231F17';
+  Chart.defaults.font.family = "'Georgia', serif";
+  Chart.defaults.font.size = 10;
+
+  const GOLD='#C9A84C',POS='#6DBF7E',NEG='#C85C5C',MUTED='#7A6E58',CREAM='#EDE0C4';
+
+  new Chart(document.getElementById('cSent'), {
+    type:'bar',
+    data:{ labels:['Positive','Neutral','Negative'], datasets:[{ data:[25.4,57.6,17.0], backgroundColor:[POS+'88','#3A322888',NEG+'88'], borderColor:[POS,'#5A5040',NEG], borderWidth:1, borderRadius:4 }] },
+    options:{ indexAxis:'y', responsive:true, maintainAspectRatio:false,
+      plugins:{ legend:{display:false}, tooltip:{callbacks:{label:c=>'  '+c.parsed.x+'%'}} },
+      scales:{ x:{min:0,max:70,grid:{color:'#1E1A12'},ticks:{color:MUTED,callback:v=>v+'%'}}, y:{grid:{display:false},ticks:{color:CREAM,font:{size:11}}} }
+    }
+  });
+
+  new Chart(document.getElementById('cRadar'), {
+    type:'radar',
+    data:{ labels:['Sight','Sound','Smell','Touch','Taste'], datasets:[{ data:[7,9,8,6,7], backgroundColor:GOLD+'22', borderColor:GOLD, borderWidth:1.5, pointBackgroundColor:GOLD, pointRadius:3 }] },
+    options:{ responsive:true, maintainAspectRatio:false,
+      plugins:{ legend:{display:false} },
+      scales:{ r:{ min:0,max:10, grid:{color:'#231F17'}, angleLines:{color:'#231F17'}, pointLabels:{color:CREAM,font:{size:11}}, ticks:{display:false} } }
+    }
+  });
+</script>
+
+<script src="/static/chatbot.js?v=3"></script>
+</body>
+</html>

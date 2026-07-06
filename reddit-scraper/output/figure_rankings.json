@@ -1,0 +1,46 @@
+{
+  "ranked": [
+    {
+      "figure": "Einstein",
+      "avg_score": -0.0138,
+      "group": "Mixed/Neutral",
+      "positive_pct": 20.1,
+      "negative_pct": 20.6,
+      "neutral_pct": 59.3,
+      "total_texts": 708,
+      "distilbert_positive_pct": 34.7
+    },
+    {
+      "figure": "Cleopatra",
+      "avg_score": -0.0308,
+      "group": "Mixed/Neutral",
+      "positive_pct": 12.1,
+      "negative_pct": 16.0,
+      "neutral_pct": 71.9,
+      "total_texts": 726,
+      "distilbert_positive_pct": 33.3
+    },
+    {
+      "figure": "Gandhi",
+      "avg_score": -0.1478,
+      "group": "Moderately Negative",
+      "positive_pct": 11.8,
+      "negative_pct": 29.6,
+      "neutral_pct": 58.5,
+      "total_texts": 743,
+      "distilbert_positive_pct": 31.9
+    }
+  ],
+  "groups": {
+    "Highly Positive": [],
+    "Moderately Positive": [],
+    "Mixed/Neutral": [
+      "Einstein",
+      "Cleopatra"
+    ],
+    "Moderately Negative": [
+      "Gandhi"
+    ],
+    "Highly Negative": []
+  }
+}

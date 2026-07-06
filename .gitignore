@@ -1,0 +1,28 @@
+# Environments
+.venv/
+venv/
+env/
+*.venv
+
+# Secrets
+.env
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+.claude/
+
+# Reddit scraper — resumable state / raw per-figure cache (regenerate via scraper.py)
+reddit-scraper/output/cache/
+reddit-scraper/output/*checkpoint*.json

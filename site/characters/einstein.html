@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Albert Einstein — HistOracle</title>
+  <link rel="stylesheet" href="/static/site.css?v=3" />
+  <link rel="stylesheet" href="/static/chatbot.css?v=3" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+</head>
+<body data-character="einstein">
+
+<nav class="site-nav">
+  <a href="/" class="brand">Hist<em>Oracle</em></a>
+  <span class="nav-sep">|</span>
+  <a href="/" class="nav-link">Dashboard</a>
+  <a href="/characters/einstein" class="nav-link active">Einstein</a>
+  <a href="/characters/shakespeare" class="nav-link">Shakespeare</a>
+  <a href="/characters/davinci" class="nav-link">Da Vinci</a>
+  <a href="/characters/armstrong" class="nav-link">Armstrong</a>
+  <a href="/characters/michelangelo" class="nav-link">Michelangelo</a>
+  <a href="/characters/curie" class="nav-link">Curie</a>
+  <a href="/characters/tesla" class="nav-link">Tesla</a>
+  <span class="nav-spacer"></span>
+  <span class="nav-tag">7 figures · 8,726 posts · 87.4% ROC AUC</span>
+</nav>
+
+<div class="char-dash">
+
+  <!-- HERO -->
+  <div class="char-dash-hero">
+    <div class="cdh-info">
+      <div class="cdh-eyebrow">Science · Culture · Universal Icon</div>
+      <div class="cdh-name">Albert Einstein</div>
+      <div class="cdh-tag">Pop-culture's universal shorthand for genius. 633 texts analyzed across multiple subreddits — the broadest cross-platform reach in the lineup. The meme is the front door; the substance behind it is what sustains the chat.</div>
+    </div>
+    <div class="cdh-kpis">
+      <div class="stat">
+        <div class="stat-label">Audience pull</div>
+        <div class="stat-value qual">2nd-strongest in lineup</div>
+        <div class="stat-sub">Score <span class="num">0.52 / 1.0</span> · just behind Curie</div>
+      </div>
+      <div class="stat">
+        <div class="stat-label">Public reception</div>
+        <div class="stat-value qual">Net positive, debate-friendly</div>
+        <div class="stat-sub">Skews positive by <span class="num">8 points</span> — physics threads invite friendly disagreement</div>
+      </div>
+      <div class="stat">
+        <div class="stat-label">Reach</div>
+        <div class="stat-value qual">Cross-audience</div>
+        <div class="stat-sub"><span class="num">633</span> posts span every community we sampled — no single-audience dependency</div>
+      </div>
+      <div class="stat">
+        <div class="stat-label">Day-1 launch readiness</div>
+        <div class="stat-value qual">Launch-ready</div>
+        <div class="stat-sub">Qualitative review: <span class="num">7 / 10</span> · the universal shorthand for genius</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CHARTS -->
+  <div class="char-dash-mid">
+    <div class="chart-card">
+      <div class="ct-title">Sentiment breakdown · 633 texts</div>
+      <div class="ct-sub">LLM (Gemini) classification — % of analyzed posts and comments</div>
+      <div class="ct-wrap"><canvas id="cSent"></canvas></div>
+    </div>
+    <div class="chart-card">
+      <div class="ct-title">Sensory profile · relative intensity</div>
+      <div class="ct-sub">Five-sense weight based on documented biographical detail and chat potential</div>
+      <div class="ct-wrap"><canvas id="cRadar"></canvas></div>
+    </div>
+  </div>
+
+  <!-- SENSES -->
+  <div class="char-dash-senses">
+    <div class="sense-tile">
+      <div class="st-icon">👁</div>
+      <span class="st-label">Sight</span>
+      <ul class="st-items">
+        <li>Wild white hair — Princeton made it iconic</li>
+        <li>Sütterlin handwriting, small and slanted</li>
+        <li>His desk the day he died — papers, pipe in ashtray</li>
+        <li>Bare feet in sandals, no socks, ever</li>
+      </ul>
+    </div>
+    <div class="sense-tile">
+      <div class="st-icon">👂</div>
+      <span class="st-label">Sound</span>
+      <ul class="st-items">
+        <li>Violin — Mozart and Bach, played daily</li>
+        <li>His high cackling laugh, indulged often</li>
+        <li>Sailboat <em>Tinef</em> on Long Island Sound</li>
+        <li>Princeton lectures in classical German rhythm</li>
+      </ul>
+    </div>
+    <div class="sense-tile">
+      <div class="st-icon">👃</div>
+      <span class="st-label">Smell</span>
+      <ul class="st-items">
+        <li>Pipe tobacco — constant, even after bans</li>
+        <li>Chalk dust in Berlin and Princeton offices</li>
+        <li>Saltwater on summer sailing trips</li>
+        <li>Ink on cheap rough paper — his 1905 submissions</li>
+      </ul>
+    </div>
+    <div class="sense-tile">
+      <div class="st-icon">✋</div>
+      <span class="st-label">Touch</span>
+      <ul class="st-items">
+        <li>Pipe stem worn smooth between his teeth</li>
+        <li>Violin strings, calloused fingertips</li>
+        <li>Pencils — preferred over pens, broke leads constantly</li>
+        <li>Wool sweaters of the Princeton years, never tucked in</li>
+      </ul>
+    </div>
+    <div class="sense-tile">
+      <div class="st-icon">👅</div>
+      <span class="st-label">Taste</span>
+      <ul class="st-items">
+        <li>German pastries — Kirschtorte, Sachertorte</li>
+        <li>Spaghetti — he loved Italian food</li>
+        <li>Black tea, often with lemon</li>
+        <li>Princeton dining hall — simple, repetitive, he didn't care</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- ANGLES -->
+  <div class="char-dash-angles">
+    <div class="angle-card">
+      <div class="ac-title">Universal shorthand for genius</div>
+      <div class="ac-body">Already a meme before HistOracle says a word. Lean into the posters and tongue photo as the front door, then lead users into the substance: the 1905 papers, the Manhattan Project regret, turning down Israel.</div>
+    </div>
+    <div class="angle-card">
+      <div class="ac-title">The rebel scientist</div>
+      <div class="ac-body">Resigned German citizenship at 16. Turned down the Israeli presidency in 1952. Wrote to Roosevelt to start the Manhattan Project and spent the rest of his life regretting it. None of this is in the meme.</div>
+    </div>
+    <div class="angle-card">
+      <div class="ac-title">Music partnership</div>
+      <div class="ac-body">Played violin daily. Real partnership potential with classical streaming, concert venues, music education programs — "talk to Einstein about the Mozart sonata you just heard."</div>
+    </div>
+    <div class="angle-card">
+      <div class="ac-title">"No socks" hook + Princeton edu</div>
+      <div class="ac-body">"The big toe always makes a hole — so I stopped wearing socks." That's viral. Tee shirts, memes, chat openers. Pairs with Princeton, IAS, and physics department partnerships.</div>
+    </div>
+  </div>
+
+</div>
+<footer class="site-foot">
+  HistOracle · Albert Einstein · Engagement 0.515 · +8.2pp net sentiment · April 2026
+</footer>
+
+<script>
+  Chart.defaults.color = '#7A6E58';
+  Chart.defaults.borderColor = '#231F17';
+  Chart.defaults.font.family = "'Georgia', serif";
+  Chart.defaults.font.size = 10;
+
+  const GOLD = '#C9A84C', POS = '#6DBF7E', NEG = '#C85C5C', MUTED = '#7A6E58', CREAM = '#EDE0C4';
+
+  new Chart(document.getElementById('cSent'), {
+    type: 'bar',
+    data: {
+      labels: ['Positive', 'Neutral', 'Negative'],
+      datasets: [{ data: [25.1, 58.0, 16.9], backgroundColor: [POS+'88','#3A322888',NEG+'88'], borderColor:[POS,'#5A5040',NEG], borderWidth:1, borderRadius:4 }]
+    },
+    options: { indexAxis:'y', responsive:true, maintainAspectRatio:false,
+      plugins:{ legend:{display:false}, tooltip:{callbacks:{label:c=>'  '+c.parsed.x+'%'}} },
+      scales:{ x:{min:0,max:70,grid:{color:'#1E1A12'},ticks:{color:MUTED,callback:v=>v+'%'}}, y:{grid:{display:false},ticks:{color:CREAM,font:{size:11}}} }
+    }
+  });
+
+  new Chart(document.getElementById('cRadar'), {
+    type: 'radar',
+    data: {
+      labels: ['Sight','Sound','Smell','Touch','Taste'],
+      datasets: [{ data:[7,8,6,7,6], backgroundColor:GOLD+'22', borderColor:GOLD, borderWidth:1.5, pointBackgroundColor:GOLD, pointRadius:3 }]
+    },
+    options: { responsive:true, maintainAspectRatio:false,
+      plugins:{ legend:{display:false} },
+      scales:{ r:{ min:0, max:10, grid:{color:'#231F17'}, angleLines:{color:'#231F17'}, pointLabels:{color:CREAM,font:{size:11}}, ticks:{display:false} } }
+    }
+  });
+</script>
+
+<script src="/static/chatbot.js?v=3"></script>
+</body>
+</html>

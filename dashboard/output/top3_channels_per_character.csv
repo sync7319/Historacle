@@ -1,0 +1,22 @@
+character,channel,fit,cac_usd,roas,payback_months,min_budget,time_to_signal_weeks,brand_safety
+Einstein,google_search,1.214,31.21,1.96,3.06,500,1,high
+Einstein,podcast_host_read,1.336,47.64,1.28,4.67,3000,4,high
+Einstein,youtube_sponsorship,1.266,49.88,1.23,4.89,1500,3,high
+Leonardo da Vinci,google_search,1.228,30.85,1.98,3.03,500,1,high
+Leonardo da Vinci,youtube_sponsorship,1.36,43.25,1.41,4.24,1500,3,high
+Leonardo da Vinci,seo_content,1.3,61.05,1.0,5.99,200,12,high
+Marie Curie,google_search,1.203,31.48,1.94,3.09,500,1,high
+Marie Curie,youtube_sponsorship,1.275,49.2,1.24,4.83,1500,3,high
+Marie Curie,podcast_host_read,1.188,60.22,1.02,5.91,3000,4,high
+Michelangelo,google_search,1.228,30.85,1.98,3.03,500,1,high
+Michelangelo,seo_content,1.3,61.05,1.0,5.99,200,12,high
+Michelangelo,youtube_sponsorship,1.12,63.78,0.96,6.26,1500,3,high
+Neil Armstrong,google_search,1.228,30.85,1.98,3.03,500,1,high
+Neil Armstrong,youtube_sponsorship,1.368,42.78,1.43,4.2,1500,3,high
+Neil Armstrong,podcast_host_read,1.315,49.17,1.24,4.83,3000,4,high
+Nikola Tesla,google_search,1.228,30.85,1.98,3.03,500,1,high
+Nikola Tesla,youtube_sponsorship,1.24,52.03,1.18,5.11,1500,3,high
+Nikola Tesla,seo_content,1.18,67.26,0.91,6.6,200,12,high
+Shakespeare,google_search,1.21,31.32,1.95,3.07,500,1,high
+Shakespeare,youtube_sponsorship,1.222,53.61,1.14,5.26,1500,3,high
+Shakespeare,seo_content,1.282,61.93,0.99,6.08,200,12,high
