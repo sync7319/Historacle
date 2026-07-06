@@ -1,19 +1,21 @@
 # HistOracle — Character Selection Research
 
-Research and decision-support work for **HistOracle**, a startup building an immersive chat app
-where users hold one-on-one conversations with historical figures. HistOracle's defining bet is
-sensory: it's not another text-only "talk to a famous person" novelty — every conversation is
-grounded in the **taste, touch, smell, sound, and sight** of a figure's life and era. Ask
-Michelangelo about the Sistine Chapel and you get marble dust, lamp oil, and four years of
-looking up; ask Marie Curie about radium and you get the faint blue glow, cold Paris winters,
-and the smell of pitchblende boiling.
+A direct engagement with **HistOracle**, a startup building an immersive chat app where users
+hold one-on-one conversations with historical figures. HistOracle's defining bet is sensory:
+it's not another text-only "talk to a famous person" novelty — every conversation is grounded in
+the **taste, touch, smell, sound, and sight** of a figure's life and era. Ask Michelangelo about
+the Sistine Chapel and you get marble dust, lamp oil, and four years of looking up; ask Marie
+Curie about radium and you get the faint blue glow, cold Paris winters, and the smell of
+pitchblende boiling.
 
-A chat app lives or dies on its opening lineup. If the first characters are boring, divisive, or
-a poor fit for casual use, the product fails before it gets a fair test. This repo treats
-**which figures to launch, which to hold back, and what to focus on for each** as a research
-problem rather than an intuition call. Every candidate is run through a three-layer pipeline
-built on **Reddit data** — sentiment, qualitative LLM review, and a predictive engagement
-model — before earning a place on the launch list.
+I spoke with the HistOracle team and dug into the pain points from their initial release. The
+one that mattered most: **character selection was being made on intuition**, and a chat app lives
+or dies on its opening lineup — if the first characters are boring, divisive, or a poor fit for
+casual use, the product fails before it gets a fair test. This project was built to fix that,
+replacing gut calls with grounded evidence for **which figures to launch, which to hold back, and
+what to focus on for each**. Every candidate is run through a three-layer pipeline built on
+**Reddit data** — sentiment, qualitative LLM review, and a predictive engagement model — before
+earning a place on the launch list.
 
 > **Scope note:** This analysis is built entirely on public Reddit discussion (~25,000 posts and
 > comments across 53 figures). It does not include competitor-app data.
